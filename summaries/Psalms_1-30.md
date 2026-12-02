@@ -3,6 +3,8 @@
 ### Summary
 Psalm 1 serves as the gateway to the entire Psalter, presenting the foundational choice between two paths.
 
+### Key Lessons
+
 **Verses 1-3 — The Blessed Man**
 - The "blessed" man is not simply happy but is in a state of covenant faithfulness. He is defined by what he does not do: he does not follow the advice of the wicked, join with sinners, or settle into the doubt of scoffers.
 - His delight is in the law of the Lord, meditating on it day and night. This is a description of a life rooted in Scripture, where God's Word is not a burden but a source of joy.
@@ -20,6 +22,8 @@ Psalm 1 serves as the gateway to the entire Psalter, presenting the foundational
 
 ### Summary
 Psalm 2 is a royal psalm that reveals the cosmic rebellion against God's authority.
+
+### Key Lessons
 
 **Verses 1-3 — The Rebellion of the Nations**
 - The nations rage and the rulers take counsel against the Lord and His Anointed, seeking to throw off divine rule.
@@ -46,6 +50,8 @@ Psalm 2 is a royal psalm that reveals the cosmic rebellion against God's authori
 ### Summary
 This is the first psalm with a title linking it to a specific event in David's life—his flight from his son Absalom. It is a psalm of personal distress, a morning prayer from a king who has lost his throne.
 
+### Key Lessons
+
 **Verses 1-5 — A Morning Prayer in Distress**
 - David's enemies have increased, and many are saying there is no help for him from God.
 - This resonates with the experience of abandonment and of facing a seemingly hopeless situation.
@@ -64,6 +70,8 @@ This is the first psalm with a title linking it to a specific event in David's l
 ### Summary
 Psalm 4 is an evening psalm, a companion to the morning prayer of Psalm 3. It is a prayer for relief from distress and a response to the taunts of enemies who seek to shame the psalmist.
 
+### Key Lessons
+
 **Verses 1-3 — An Evening Prayer for Relief**
 - David appeals to God, who has previously answered him, asking for mercy and a hearing. He contrasts the emptiness of seeking after lies with the security of the Lord.
 - David addresses his adversaries, asking how long they will love vain words and seek after falsehood. He calls them to know that the Lord has set apart the godly for Himself.
@@ -81,6 +89,8 @@ Psalm 4 is an evening psalm, a companion to the morning prayer of Psalm 3. It is
 
 ### Summary
 Psalm 5 is a morning prayer, a petition for guidance and protection.
+
+### Key Lessons
 
 **Verses 1-6 — A Morning Prayer for Guidance**
 - David begins with a cry to God, asking Him to give ear to his words and consider his meditation. He is a king who relies on God's direction for the day ahead.
@@ -101,6 +111,8 @@ Psalm 5 is a morning prayer, a petition for guidance and protection.
 ### Summary
 Psalm 6 is a psalm of penitence, one of the seven penitential psalms. It is a cry of someone suffering deeply, possibly from illness, feeling the weight of God's discipline.
 
+### Key Lessons
+
 **Verses 1-5 — A Penitential Cry**
 - David does not deny his sin but pleads for mercy: "O Lord, do not rebuke me in Your anger, nor chasten me in Your hot displeasure."
 - He acknowledges that his sin has brought him low, and his soul is deeply troubled.
@@ -119,6 +131,8 @@ Psalm 6 is a psalm of penitence, one of the seven penitential psalms. It is a cr
 
 ### Summary
 Psalm 7 is a prayer for deliverance from persecution, attributed to David. It is a cry of innocence and a call for divine justice.
+
+### Key Lessons
 
 **Verses 1-9 — A Prayer for Justice**
 - David takes refuge in God, asking to be saved from those who pursue him.
@@ -139,6 +153,8 @@ Psalm 7 is a prayer for deliverance from persecution, attributed to David. It is
 ### Summary
 Psalm 8 is a magnificent hymn of praise that reflects on the glory of God revealed in creation and the dignity He has bestowed upon humanity. It begins and ends with the same exclamation: "O Lord, our Lord, how excellent is Your name in all the earth!"
 
+### Key Lessons
+
 **Verses 1-4 — The Majesty of God and the Dignity of Man**
 - The psalmist looks at the heavens, the work of God's fingers, and is struck by the vastness of the universe and the apparent insignificance of man. Yet God has crowned man with glory and honor.
 - This psalm highlights the high view of humanity in Scripture. Man, created a little lower than the angels, was given dominion over the works of God's hands.
@@ -155,6 +171,8 @@ Psalm 8 is a magnificent hymn of praise that reflects on the glory of God reveal
 
 ### Summary
 Psalm 9 is a psalm of praise and thanksgiving for God's deliverance and just rule. It begins with a commitment to praise the Lord with the whole heart and to tell of all His marvelous works.
+
+### Key Lessons
 
 **Verses 1-10 — Praise for God's Just Rule**
 - The psalmist rejoices in God's salvation, recognizing that God has vindicated him and defeated his enemies.
@@ -174,6 +192,8 @@ Psalm 9 is a psalm of praise and thanksgiving for God's deliverance and just rul
 ### Summary
 Psalm 10 is a lament that grapples with the apparent prosperity of the wicked and the seeming silence of God. It begins with the haunting question: "Why do You stand afar off, O Lord? Why do You hide in times of trouble?"
 
+### Key Lessons
+
 **Verses 1-11 — The Problem of the Wicked**
 - The psalmist describes the wicked in vivid detail—they are proud, boastful, greedy, and given to violence.
 - They oppress the poor and the helpless, and they say in their heart, "God has forgotten; He has hidden His face."
@@ -192,6 +212,8 @@ Psalm 10 is a lament that grapples with the apparent prosperity of the wicked an
 
 ### Summary
 Psalm 11 is a psalm of confidence in God in the face of fear and danger.
+
+### Key Lessons
 
 **Verses 1-3 — Confidence Amid Fear**
 - The psalmist is advised by his friends to flee to the mountains like a bird, as the wicked bend their bows and prepare to shoot in darkness.
@@ -214,6 +236,8 @@ Psalm 11 is a psalm of confidence in God in the face of fear and danger.
 ### Summary
 Psalm 12 is a plea for help in a time of universal corruption and falsehood.
 
+### Key Lessons
+
 **Verses 1-4 — A Cry for Help in a Corrupt World**
 - The psalmist laments that the godly man ceases to exist, and the faithful vanish from among the children of men. He observes that everyone speaks falsehood with flattering lips and a double heart.
 - This is a cry of despair about the state of society, where truth is rare and deception is the norm.
@@ -233,6 +257,8 @@ Psalm 12 is a plea for help in a time of universal corruption and falsehood.
 
 ### Summary
 Psalm 13 is an emotional lament of one who feels forgotten and abandoned by God. The psalmist cries out, "How long, O Lord? Will You forget me forever? How long will You hide Your face from me?"
+
+### Key Lessons
 
 **Verses 1-4 — How Long, O Lord?**
 - The repetition of "How long" four times underscores the depth of his distress. He is not just in trouble; he feels the absence of God acutely, his soul is sorrowful, and his enemy seems to be triumphing over him.
@@ -254,6 +280,8 @@ Psalm 13 is an emotional lament of one who feels forgotten and abandoned by God.
 ### Summary
 Psalm 14 is a declaration of human depravity, famously quoted by the Apostle Paul in Romans 3. It opens with the bold statement: "The fool has said in his heart, 'There is no God.'"
 
+### Key Lessons
+
 **Verses 1-3 — The Fool Says There Is No God**
 - This is a practical denial of God's moral government.
 - The fool is morally corrupt, doing abominable works, and there is none who does good.
@@ -273,6 +301,8 @@ Psalm 14 is a declaration of human depravity, famously quoted by the Apostle Pau
 ### Summary
 Psalm 15 is an entrance liturgy, a psalm that asks and answers the question: who is worthy to dwell in God's holy hill?
 
+### Key Lessons
+
 **Verses 1-5 — Who Shall Dwell in Your Holy Hill?**
 - It describes the character of the one who is fit to be in God's presence, the one who walks uprightly and works righteousness.
 - This is a description of ethical integrity—the person who speaks truth in his heart, does not backbite or do evil to his neighbor, and does not take up a reproach against his friend.
@@ -289,6 +319,8 @@ Psalm 15 is an entrance liturgy, a psalm that asks and answers the question: who
 
 ### Summary
 Psalm 16 is a psalm of trust and confidence in God, a beautiful reflection on the Lord's security.
+
+### Key Lessons
 
 **Verses 1-8 — The Lord Is My Portion**
 - David begins with a simple plea for preservation: "Preserve me, O God, for in You I put my trust."
@@ -309,6 +341,8 @@ Psalm 16 is a psalm of trust and confidence in God, a beautiful reflection on th
 ### Summary
 Psalm 17 is a prayer for deliverance and vindication, a plea from a righteous man for God to hear his cause and judge his adversaries.
 
+### Key Lessons
+
 **Verses 1-7 — A Prayer for Vindication**
 - David appeals to God to attend to his cry and to give ear to his prayer, for it comes from lips that are not deceitful.
 - He appeals to God to test his heart and to visit him in the night, knowing that his words are sincere and that he has kept himself from the way of the violent.
@@ -327,6 +361,8 @@ Psalm 17 is a prayer for deliverance and vindication, a plea from a righteous ma
 
 ### Summary
 Psalm 18 is a long psalm of royal thanksgiving, a celebration of God's deliverance from all of David's enemies. The title connects it to the period when the Lord had delivered David from the hand of Saul and all his other enemies.
+
+### Key Lessons
 
 **Verses 1-14 — Praise for Deliverance**
 - David begins with an outpouring of love and praise to God, using a cascade of metaphors: "The Lord is my rock and my fortress and my deliverer; my God, my strength, in whom I will trust; my shield and the horn of my salvation, my stronghold."
@@ -349,6 +385,8 @@ Psalm 18 is a long psalm of royal thanksgiving, a celebration of God's deliveran
 
 ### Summary
 Psalm 19 is a magnificent hymn that celebrates the revelation of God in nature and in Scripture.
+
+### Key Lessons
 
 **Verses 1-6 — The Revelation in Creation**
 - The psalm begins with the silent but eloquent testimony of the heavens: "The heavens declare the glory of God; and the firmament shows His handiwork."
@@ -373,6 +411,8 @@ Psalm 19 is a magnificent hymn that celebrates the revelation of God in nature a
 ### Summary
 Psalm 20 is a prayer for the king before a battle, a communal cry for God's help and blessing upon the Lord's anointed.
 
+### Key Lessons
+
 **Verses 1-5 — A Prayer for the King**
 - The people bless the king in the name of the Lord, asking that God would answer him in the day of trouble and send him help from the sanctuary.
 - This is a recognition that the king's victory depends on divine assistance rather than on military might or human strategy.
@@ -390,6 +430,8 @@ Psalm 20 is a prayer for the king before a battle, a communal cry for God's help
 
 ### Summary
 Psalm 21 is a psalm of thanksgiving for the king's victory, the answer to the prayer offered in Psalm 20.
+
+### Key Lessons
 
 **Verses 1-7 — Thanksgiving for the King's Victory**
 - The people rejoice in the king's strength and exult in the salvation of the Lord.
@@ -410,6 +452,8 @@ Psalm 21 is a psalm of thanksgiving for the king's victory, the answer to the pr
 
 ### Summary
 Psalm 22 is a profound psalm of lament that begins with the cry of desertion: "My God, My God, why have You forsaken Me?" These are the very words Jesus uttered on the cross, demonstrating that this psalm is a Messianic prophecy.
+
+### Key Lessons
 
 **Verses 1-8 — The Cry of Abandonment**
 - The psalmist feels abandoned by God despite his cries, a feeling of deep anguish and despair.
@@ -434,6 +478,8 @@ Psalm 22 is a profound psalm of lament that begins with the cry of desertion: "M
 ### Summary
 Psalm 23 is perhaps the most beloved and well-known psalm, a profound expression of trust and comfort in the Lord's shepherding care. "The Lord is my shepherd; I shall not want." This simple declaration establishes a personal and intimate relationship with God.
 
+### Key Lessons
+
 **Verses 1-4 — The Shepherd's Care**
 - The psalmist describes the Lord as a shepherd who provides every need: green pastures for rest, still waters for refreshment, and guidance in the paths of righteousness.
 - The psalm transitions from quiet rest to a journey through the valley of the shadow of death. The psalmist declares, "I will fear no evil; for You are with me."
@@ -450,6 +496,8 @@ Psalm 23 is perhaps the most beloved and well-known psalm, a profound expression
 
 ### Summary
 Psalm 24 is a majestic psalm that celebrates the Lord as the King of Glory and Creator of all things.
+
+### Key Lessons
 
 **Verses 1-6 — The Earth Is the Lord's**
 - A declaration of God's ownership of the earth opens the psalm: "The earth is the Lord's, and all its fullness, the world and those who dwell therein."
@@ -469,6 +517,8 @@ Psalm 24 is a majestic psalm that celebrates the Lord as the King of Glory and C
 
 ### Summary
 Psalm 25 is a penitential psalm, an acrostic prayer for guidance, forgiveness, and deliverance.
+
+### Key Lessons
 
 **Verses 1-7 — A Prayer for Guidance and Forgiveness**
 - The psalmist lifts up his soul to the Lord, trusting in Him and asking not to be put to shame.
@@ -492,6 +542,8 @@ Psalm 25 is a penitential psalm, an acrostic prayer for guidance, forgiveness, a
 ### Summary
 Psalm 26 is a prayer for vindication, a plea for God to judge the psalmist's integrity.
 
+### Key Lessons
+
 **Verses 1-8 — A Plea for Vindication**
 - David asks God to examine and test his heart, asserting that he has walked in his integrity and trusted in the Lord without wavering.
 - He has not sat with idolatrous or deceitful men but has loved the habitation of God's house and the place where His glory dwells.
@@ -510,6 +562,8 @@ Psalm 26 is a prayer for vindication, a plea for God to judge the psalmist's int
 ### Summary
 Psalm 27 is a psalm of confidence and trust in the Lord, declaring that God is the believer's light and salvation. "The Lord is my light and my salvation; whom shall I fear?" This is a statement of ultimate security.
 
+### Key Lessons
+
 **Verses 1-6 — The Lord Is My Light**
 - The psalmist is so confident in God's protection that even if an army encamps against him, his heart shall not fear.
 - His one desire is to dwell in the house of the Lord all the days of his life, to behold the beauty of the Lord, and to meditate in His temple.
@@ -527,6 +581,8 @@ Psalm 27 is a psalm of confidence and trust in the Lord, declaring that God is t
 
 ### Summary
 Psalm 28 is a prayer for deliverance and a song of thanksgiving.
+
+### Key Lessons
 
 **Verses 1-5 — A Cry for Deliverance**
 - David cries out to the Lord, his Rock, not to be silent or deaf to his cries. He fears being like those who go down to the pit if God does not answer him.
@@ -547,6 +603,8 @@ Psalm 28 is a prayer for deliverance and a song of thanksgiving.
 ### Summary
 Psalm 29 is a powerful psalm of praise that celebrates the voice of the Lord in the storm. It is a call for the heavenly beings to ascribe glory and strength to the Lord.
 
+### Key Lessons
+
 **Verses 1-9 — The Voice of the Lord in the Storm**
 - The psalmist describes the voice of the Lord as majestic, powerful, and full of majesty. It is a voice that breaks the cedars of Lebanon and makes them skip like a calf, a voice that shakes the wilderness and strips the forests bare.
 - This psalm is a vivid depiction of a thunderstorm, a display of God's power and sovereignty over nature.
@@ -564,6 +622,8 @@ Psalm 29 is a powerful psalm of praise that celebrates the voice of the Lord in 
 
 ### Summary
 Psalm 30 is a psalm of thanksgiving for deliverance from a life-threatening illness or crisis. The title indicates it was a song at the dedication of the house of David, but its content is a personal testimony of healing.
+
+### Key Lessons
 
 **Verses 1-6 — Thanksgiving for Healing**
 - David declares, "I will extol You, O Lord, for You have lifted me up, and have not made my foes to rejoice over me."
