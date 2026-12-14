@@ -574,38 +574,110 @@ Jericho is shut up (v 1). God instructs Joshua on how to besiege it (v 2). The c
 ### Key Lessons
 
 
-This Chapter gives the reality of the spiritual war fare.
+1️⃣ **Victory Is Possible Again**
 
-#️⃣ The Bible is not a sugarcoated book, even the very elect also have their weaknesses and down sides chronicled.
+⏩ After Achan’s sin was dealt with, God said, “Fear not” (v 1). Failure need not be final.
+
+2️⃣ **Follow God’s Plan**
+
+⏩ Israel won when they followed the Lord’s instructions (v 2-8).
+
+3️⃣ **Persevere to the End**
+
+⏩ Joshua did not draw back his spear until the victory was complete (v 26).
+
+4️⃣ **Put God’s Word at the Centre**
+
+⏩ Joshua built an altar and read the law to all the people (v 30-35).
+
+
+> 🙏 **Prayer:** Lord help us to depend on you all the time. Help us to lay down at your altar all our feeble plans, so you reveal to us the winning formula for the spiritual warfare. In Jesus' name we ask. Amen.
+
+
+
+---
+
+
+## Joshua 9
+
+
+### Summary
+
+The kings combine against Israel. The Gibeonites, by craft and deception, obtain a league, for which they are condemned to perpetual bondage.
+
+
+### Key Lessons
+
+
+This Chapter gives the reality of the spiritual warfare.
+
+#️⃣ The Bible is not a sugarcoated book, even the very elect also have their weaknesses and downsides chronicled.
 
 #️⃣ The enemies of the spiritual warfare are real.
 
-#️⃣ Spiritual progress of God’s church churns a turbulence in the waters of the enemy creating uneasiness and anxiety.
+#️⃣ Spiritual progress of God’s church churns a turbulence in the waters of the enemy, creating uneasiness and anxiety.
 
 #️⃣ Enemies of God will always unanimously converge in fighting good men. Those who hate the truth will always find common ground.
 
 #️⃣ The enemy will ever be changing the tactics of the warfare as follows:
 
-(a) Deception - through false teachings, lies or misinterpretation of the bible.
+**(a) Deception** – through false teachings, lies or misinterpretation of the Bible.
 
-(b) Distraction - the Gibeonites removed the focus of the Israelites from conquest to treaties; forgetting that the mandate was to go and conquer.
+**(b) Distraction** – the Gibeonites removed the focus of the Israelites from conquest to treaties, forgetting that the mandate was to go and conquer.
 
-(c) Division - the people were angry with the decision of the leaders. It is the devil’s strategy to use disunity, conflict and strife among believers to derail mission strategy.
+**(c) Division** – the people were angry with the decision of the leaders. It is the devil’s strategy to use disunity, conflict and strife among believers to derail mission strategy.
 
-(d) Deviation - just a slight departure from the set standard and cause the church to waste time on that which misses the set standard.
+**(d) Deviation** – just a slight departure from the set standard can cause the church to waste time on that which misses the set standard.
 
-(e) Dishonesty - The church becomes weak when it loses warriors that are true to duty.
+**(e) Dishonesty** – the church becomes weak when it loses warriors that are true to duty.
 
 #️⃣ Deception is the worst infiltration tactic.
 
-⏩ History of the 2nd and 3 century AD shows that the more the Christians were killed, their blood was like seed having a ripple effect of exponential growth. From thence the enemy changed his tactics from blood bath to mind warfare and deception. Now the devil is in the church so believers must be very careful.
+⏩ History of the 2nd and 3rd century AD shows that the more the Christians were killed, their blood was like seed having a ripple effect of exponential growth. From thence the enemy changed his tactics from blood bath to mind warfare and deception. Now the devil is in the church, so believers must be very careful.
 
 #️⃣ When we do not consult God, we will fall prey to the traps of evil men.
 
 ✍🏽 The Devil will deceive, even the very elect if that were possible!
 
 
-> 🙏 **Prayer:** Lord help us to depend on you all the time. Help us to lay down at your altar all our feeble plans, so you reveal to us the winning formula for the spiritual warfare. In Jesus' name we ask. Amen.
+> 🙏 **Prayer:** Lord, help us to open our eyes to the realities of the great controversy. Open our eyes to the snares of the evil one. Oh, that we may never be deceived by sugar-coated lies and sweet-tongued prophets. In Jesus’ name we pray. Amen.
+
+
+
+---
+
+
+## Joshua 10
+
+
+### Summary
+
+Five kings war against Gibeon (v 1), and Joshua rescues it (v 6). God fighteth against them with hailstones (v 11). The sun and moon stand still at the word of Joshua (v 12). The five kings are mured in a cave, brought forth, scornfully used, and hanged (v 22–26). Seven kings more are conquered (v 28). Joshua returneth to Gilgal (v 43).
+
+
+### Key Lessons
+
+
+#️⃣ There will ever be terror in the camp of the enemy when God’s servants are true to mission and conquering territories.
+
+#️⃣ Unholy alliances have consequences of bitterness. Those who make unholy alliances will one day pay the price, and fight wars that are not theirs in order to extricate themselves.
+
+#️⃣ In all things God works for the good of them that love the Lord. When the enemies thought that an alliance would give them synergy, little did they know that their alliance would accelerate their defeat.
+
+#️⃣ Be careful of the devil’s vicarious target. When he attacks he comes indirectly and masquerades. He attacks all that surrounds us.
+
+#️⃣ God can turn your blunders for His advantage.
+
+#️⃣ The peace treaty with Gibeon was a blunder, yet God used it as a stepping stone for an accelerated victory against 5 kings. God has power to use a crooked stick to draw a straight line. If we surrender our mistakes to Him, He has power to turn the tables and make all things to work in the pattern of our good.
+
+#️⃣ Those who decide to be enemies of God, even nature will fight against them **(v 11, 12)**.
+
+#️⃣ God’s ways are beyond human comprehension. The miracle of the sun standing still is evidence that God is not subject to His creation. He has power over it, and nature submits to His biddings.
+
+#️⃣ If God be for us, no enemy or alliance is strong enough to stand against armies of the Lord **(v 42)**.
+
+
+> 🙏 **Prayer:** Lord, may we ever be Your servants. Help us to be true to mission and ever be going forth in Your work, conquering and to conquer.
 
 
 
@@ -755,6 +827,106 @@ The bounds of the land not yet conquered (v 1). The inheritance of the two tribe
 
 
 > 🙏 **Prayer:** Lord help us to be earnest. Help us to do our honest part to completion. We pray for honest and perfect obedience in Jesus' name, Amen.
+
+
+
+---
+
+
+## Joshua 14
+
+
+### Summary
+
+The nine tribes and a half are to have their inheritance by lot. Caleb, by privilege, obtains Hebron.
+
+
+### Key Lessons
+
+
+1️⃣ **Great men of faith claim their blessings at the individual level**
+
+#️⃣ Although in the original plan, land was parcelled according to tribes, the case of Caleb was exceptional and it was hinged on his personal and exceptional faith and good report on the land of Canaan.
+
+⏩ Those who set themselves apart to follow God are sure to be rewarded for their personal efforts.
+
+⏩ The story of Caleb is an object lesson that faithful obedience will surely be rewarded.
+
+2️⃣ **Great men face giant obstacles**
+
+#️⃣ The land Caleb requested was mountainous, and it was also the territory of the giants, the sons of Anak.
+
+⏩ To men of great faith, no problem is too big or insurmountable, for with God nothing shall be impossible.
+
+3️⃣ **Great men fight great battles and sink giant names**
+
+#️⃣ It may be naïve to think that obtaining the territory of the giants came on a silver plate without resistance.
+
+⏩ Just as there had been resistance in the past, it is prudent to assume Caleb fought a big battle in his old age to gain his territory. Thus spiritual victory comes from spiritual battles.
+
+4️⃣ **Great men turn feared territories into monuments of God’s deliverance**
+
+#️⃣ After the conquest, the city was named Hebron from Kiriath-Arba. The victory of God’s people has power to change narratives, history and significance.
+
+⏩ If we could fast forward, Hebron would be David’s capital, and also the burial place of the patriarchs. Men of faith must rewrite history and turn enemy ground to trophies of God’s deliverance.
+
+5️⃣ **Great men will always have a fighting spirit**
+
+#️⃣ To claim a promise at 85 years (v 10) demonstrates a spirit of resilience in Caleb even in his old age. Although he was advanced in years, his faith and zeal for mission was unquenched.
+
+⏩ His thirst for mission matured and grew with age. In like manner, men of experience must be a source of great motivation for mission.
+
+
+> 🙏 **Prayer:** Lord, we pray for the spirit of Caleb, to be faithful in obedience and ever true to mission. In Jesus’ name we pray. Amen.
+
+
+
+---
+
+
+## Joshua 15
+
+
+### Summary
+
+The borders of the lot of Judah. Caleb’s portion and conquest. Othniel, for his valour, has Achsah, Caleb’s daughter, to wife. She obtains a blessing of her father. The cities of Judah are detailed. The Jebusites not conquered.
+
+
+### Key Lessons
+
+
+**Lessons from the allotment of Judah**
+
+#️⃣ Those who are in the commonwealth of Israel are in the plan of God’s promises and inheritance.
+
+#️⃣ Just as Judah and all tribes had different land allotted, equally, God’s church is also blessed differently.
+
+#️⃣ Although they were divided by regions and territories, they were of one blood and one purpose, and were united. Equally, regions, tribe, nation, colour and language must never be used as a weapon for division.
+
+**Lessons from Caleb’s challenge**
+
+Those who would get into marriage must:
+
+**(i)** Prove that they are brave.
+
+**(ii)** Prove that they are committed.
+
+**(iii)** Prove that they are fighters of the mission battles.
+
+**(iv)** Fight to win.
+
+**(v)** Never be afraid of any enemy. No enemy must stand as an obstacle between you and your promises.
+
+**(vi)** Take pride in taking the challenge.
+
+**(vii)** Be good negotiators.
+
+**(viii)** See into the future and think long term.
+
+**(ix)** Must be good strategists, they must know who to use. Othniel’s choice to use his wife to negotiate on his behalf demonstrated that he knew the leverage points and was a man of wisdom.
+
+
+> 🙏 **Prayer:** Lord, please help us to apply our wisdom right. Amen.
 
 
 

@@ -1563,6 +1563,41 @@ The Sabbatical year and the Year of Jubilee
 ---
 
 
+## Leviticus 26
+
+
+### Summary
+
+Blessings for obedience and curses for disobedience.
+
+
+### Key Lessons
+
+
+1️⃣ **Conditional Prophecy**
+
+➡️ God promised blessings to Israel if they walked in His statutes.
+
+\*️⃣ Blessings depended on Israel's obedience.
+
+*"Great blessings were promised to Israel on condition of obedience to the Lord’s directions...A diversity of condition is one of the means by which God designs to prove and develop character. Yet He intends that those who have worldly possessions shall regard themselves merely as stewards of His goods, as entrusted with means to be employed for the benefit of the suffering and the needy."* **{Patriarchs and Prophets 535}**
+
+2️⃣ **Curses for Disobedience**
+
+➡️ God specified the curses to be meted out to the stiff-necked.
+
+➡️ God would withhold His blessings and would punish them.
+
+\*️⃣ *"By the mouth of His servants He predicts the dangers of disobedience; He sounds the note of warning and faithfully reproves sin. His people are kept in prosperity only by His mercy, through the vigilant watch-care of chosen instrumentalities. He cannot uphold and guard a people who reject His counsel and despise His reproofs. For a time He may withhold His retributive judgments; yet He cannot always stay His hand."* **{Prophets and Kings p. 426}.**
+
+
+> 🙏 **Prayer:** Our Father in heaven, teach us to pay heed to your Word, Amen.
+
+
+
+---
+
+
 ## Leviticus 27
 
 

@@ -1,5 +1,22 @@
 // Bible Summaries PWA — Service Worker
-const CACHE_NAME = 'bible-summaries-v6';
+const CACHE_NAME = 'bible-summaries-v8';
+// Bible text never changes, so it has its own cache that app updates keep.
+// Only rename this if you ever correct a Bible file.
+const BIBLE_CACHE = 'bible-text-v1';
+const BIBLE_FILES = ['./bible/kjv.json', './bible/asv.json', './bible/web.json'];
+
+// Save each Bible once: reuse an existing copy, otherwise download it.
+async function saveBibles() {
+  const cache = await caches.open(BIBLE_CACHE);
+  await Promise.all(BIBLE_FILES.map(async url => {
+    try {
+      if (await cache.match(url)) return;
+      const old = await caches.match(url);
+      if (old) await cache.put(url, old);
+      else await cache.add(url);
+    } catch (e) { /* will be saved the first time it is opened */ }
+  }));
+}
 
 // Critical assets — app won't work without these
 const APP_SHELL = [
@@ -14,9 +31,6 @@ const APP_SHELL = [
 
 // Large assets cached opportunistically (not required for install to succeed)
 const OPTIONAL_ASSETS = [
-  './bible/kjv.json',
-  './bible/asv.json',
-  './bible/web.json',
   './summaries/Genesis.md',
   './summaries/Exodus.md',
   './summaries/Leviticus.md',
@@ -35,7 +49,9 @@ const OPTIONAL_ASSETS = [
   './summaries/Nehemiah.md',
   './summaries/Esther.md',
   './summaries/Job.md',
-  './summaries/Psalms.md',
+  './summaries/Psalms_1-30.md',
+  './summaries/Psalms_31-80.md',
+  './summaries/Psalms_81-150.md',
   './summaries/Proverbs.md',
   './summaries/Ecclesiastes.md',
   './summaries/SongofSolomon.md',
@@ -100,6 +116,7 @@ self.addEventListener('install', event => {
           });
         });
       })
+      .then(saveBibles)
       .catch(err => {
         console.error('[SW] Install failed — critical shell could not be cached:', err);
         throw err;
@@ -112,7 +129,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k !== CACHE_NAME && k !== BIBLE_CACHE).map(k => caches.delete(k)))
     )
   );
   self.clients.claim();
@@ -122,6 +139,20 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   // Only handle GET requests — never intercept POST/PUT/DELETE etc.
   if (event.request.method !== 'GET') return;
+
+  // Bible files: saved copy first, download only if there is none
+  if (new URL(event.request.url).pathname.includes('/bible/')) {
+    event.respondWith(
+      caches.open(BIBLE_CACHE).then(async cache => {
+        const saved = await cache.match(event.request);
+        if (saved) return saved;
+        const response = await fetch(event.request);
+        if (response.ok) await cache.put(event.request, response.clone());
+        return response;
+      })
+    );
+    return;
+  }
 
   // version.json: network-only with cache fallback (for update detection)
   if (event.request.url.includes('version.json')) {
