@@ -44,7 +44,7 @@ Our heavenly Father, thank You for the lessons in 2 Samuel. Teach us to lead wit
 ---
 
 
-## 2 Samuel 1: Davids Lament for Saul and Jonathan
+## 2 Samuel 1 — David’s Lament for Saul and Jonathan
 
 
 ### Summary
@@ -60,7 +60,7 @@ After Saul and Jonathans death, a reward-expecting and royal-insignia-bearing Am
 ---
 
 
-## 2 Samuel 2: A Kingdom Divided
+## 2 Samuel 2 — A Kingdom Divided
 
 
 ### Summary
@@ -76,7 +76,7 @@ David returns home after enquiring from God and is anointed king over Judah in H
 ---
 
 
-## 2 Samuel 3: The Fall of Abner
+## 2 Samuel 3 — The Fall of Abner
 
 
 ### Summary
@@ -92,7 +92,7 @@ As Davids house grows stronger, Abner defects from Ishbosheth after a personal q
 ---
 
 
-## 2 Samuel 4: The Murder of Ishbosheth
+## 2 Samuel 4 — The Murder of Ishbosheth
 
 
 ### Summary
@@ -108,7 +108,7 @@ Abners death fills all Israel, including the king, Ishbosheth (Saul's son), with
 ---
 
 
-## 2 Samuel 5: David Becomes King over All Israel
+## 2 Samuel 5 — David Becomes King over All Israel
 
 
 ### Summary
@@ -124,7 +124,7 @@ David is crowned king over all Israel. Jerusalem becomes the capital. Success co
 ---
 
 
-## 2 Samuel 6: The Ark Brought to Jerusalem
+## 2 Samuel 6 — The Ark Brought to Jerusalem
 
 
 ### Summary
@@ -181,7 +181,7 @@ We must choose to be "more vile" (humble) in our own sight to be exalted in God'
 ---
 
 
-## 2 Samuel 7: The Davidic Covenant
+## 2 Samuel 7 — The Davidic Covenant
 
 
 ### Summary
@@ -197,7 +197,7 @@ Having erected his palace, David feels the Ark of God deserved a more fitting dw
 ---
 
 
-## 2 Samuel 8: The Kingdom Established
+## 2 Samuel 8 — The Kingdom Established
 
 
 ### Summary
@@ -213,7 +213,7 @@ David secures major victories against the Philistines, Moabites, Syrians (Aramea
 ---
 
 
-## 2 Samuel 9: Covenant Kindness
+## 2 Samuel 9 — Covenant Kindness
 
 
 ### Summary
@@ -229,7 +229,7 @@ After securing his kingdom, David seeks to honour his covenant with Jonathan by 
 ---
 
 
-## 2 Samuel 10: Conflict, Courage, and Trust
+## 2 Samuel 10 — Conflict, Courage, and Trust
 
 
 ### Summary
@@ -245,7 +245,7 @@ David sends messengers to comfort Hanun, king of Ammon, after his fathers death.
 ---
 
 
-## 2 Samuel 11: The Fall of a King
+## 2 Samuel 11 — The Fall of a King
 
 
 ### Summary
@@ -374,7 +374,7 @@ By arson, Absalom forces a meeting with Joab and then David. Relationships force
 
 ---
 
-## 2 Samuel 15: Absaloms Rebellion
+## 2 Samuel 15 — Absalom’s Rebellion
 
 
 ### Summary
@@ -478,7 +478,7 @@ Nathan the prophet had said the king would take David's wives and give them to h
 
 ---
 
-## 2 Samuel 17: Wisdom, Counsel, and Gods Providence
+## 2 Samuel 17 — Wisdom, Counsel, and God’s Providence
 
 
 ### Summary
@@ -494,7 +494,7 @@ Absaloms rebellion intensifies as his advisers offer strategies to defeat David.
 ---
 
 
-## 2 Samuel 18: Absaloms Death and Davids Grief
+## 2 Samuel 18 — Absalom’s Death and David’s Grief
 
 
 ### Summary
@@ -562,7 +562,7 @@ Speed is no substitute for substance, and eagerness to serve must be matched by 
 ---
 
 
-## 2 Samuel 19: Davids Return and Restoration
+## 2 Samuel 19 — David’s Return and Restoration
 
 
 ### Summary
@@ -704,7 +704,7 @@ Though David is now weary in battle and no longer leads from the front, his men 
 
 ---
 
-## 2 Samuel 22: A Song of Deliverance and Gods Power
+## 2 Samuel 22 — A Song of Deliverance and God’s Power
 
 
 ### Summary
@@ -808,7 +808,7 @@ Do you trust that God will vindicate and honour your loyalty, even if you are ov
 
 ---
 
-## 2 Samuel 24: Sin, Repentance, and Gods Mercy
+## 2 Samuel 24 — Sin, Repentance, and God’s Mercy
 
 
 ### Summary

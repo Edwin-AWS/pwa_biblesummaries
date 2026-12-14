@@ -12,7 +12,8 @@
 
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icon-192.png">
-  <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Permanent+Marker&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="./marked.min.js"></script>
 
   <style>
@@ -235,38 +236,6 @@
       .view-toggle button{padding:10px 14px;font-size:16px;}
     }
 
-    /* ── Install tutorial modal ───────────────────────────────── */
-    .install-overlay{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:10001;display:none;align-items:center;justify-content:center;padding:16px;}
-    .install-overlay.show{display:flex;}
-    .install-modal{background:#1c2b3a;border-radius:16px;max-width:480px;width:100%;overflow:hidden;border:1px solid #c9a84c;animation:modalSlideUp .4s cubic-bezier(.4,0,.2,1);}
-    @keyframes modalSlideUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
-    .install-header{background:radial-gradient(circle at top left,#2a3f54,#1c2b3a);padding:24px 24px 16px;text-align:center;border-bottom:1px solid rgba(201,168,76,.3);}
-    .install-header .big-icon{font-size:44px;margin-bottom:10px;display:block;}
-    .install-header h2{font-family:'Permanent Marker',cursive;color:#c9a84c;font-size:1.3rem;font-weight:normal;margin-bottom:6px;}
-    .install-header p{color:#aaa;font-size:13px;font-family:Arial,sans-serif;line-height:1.5;}
-    .platform-tabs{display:flex;border-bottom:1px solid rgba(255,255,255,.1);}
-    .platform-tab{flex:1;padding:12px;text-align:center;cursor:pointer;font-size:13px;font-weight:bold;font-family:Arial,sans-serif;color:#888;transition:all .2s;border:none;background:transparent;}
-    .platform-tab.active{color:#c9a84c;border-bottom:2px solid #c9a84c;}
-    .platform-tab:hover{color:#fff;}
-    .install-steps{padding:20px 24px;}
-    .install-step{display:flex;gap:14px;align-items:flex-start;margin-bottom:20px;animation:stepFadeIn .3s ease both;}
-    @keyframes stepFadeIn{from{opacity:0;transform:translateX(-10px);}to{opacity:1;transform:translateX(0);}}
-    .install-step:nth-child(1){animation-delay:.05s;}
-    .install-step:nth-child(2){animation-delay:.12s;}
-    .install-step:nth-child(3){animation-delay:.19s;}
-    .install-step:nth-child(4){animation-delay:.26s;}
-    .step-num{width:32px;height:32px;border-radius:50%;background:#c9a84c;color:#1c2b3a;font-weight:bold;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:Arial,sans-serif;}
-    .step-content{flex:1;}
-    .step-content strong{display:block;color:#fff;font-size:14px;margin-bottom:4px;font-family:Arial,sans-serif;}
-    .step-content span{color:#aaa;font-size:13px;font-family:Arial,sans-serif;line-height:1.5;}
-    .step-icon{display:inline-block;background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.3);border-radius:6px;padding:3px 8px;font-size:12px;color:#c9a84c;font-family:Arial,sans-serif;margin-top:6px;}
-    .offline-note{margin:0 24px 20px;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.25);border-radius:8px;padding:12px 14px;font-size:12px;color:#c9a84c;font-family:Arial,sans-serif;line-height:1.6;}
-    .offline-note strong{display:block;margin-bottom:3px;font-size:13px;}
-    .install-footer{padding:16px 24px 20px;display:flex;gap:10px;border-top:1px solid rgba(255,255,255,.08);}
-    .install-cta{flex:1;background:#c9a84c;color:#1c2b3a;border:none;padding:12px;border-radius:8px;font-weight:bold;font-size:14px;cursor:pointer;font-family:Arial,sans-serif;transition:opacity .2s;}
-    .install-cta:hover{opacity:.85;}
-    .install-skip{background:transparent;border:1px solid rgba(255,255,255,.2);color:#888;padding:12px 16px;border-radius:8px;font-size:13px;cursor:pointer;font-family:Arial,sans-serif;transition:all .2s;white-space:nowrap;}
-    .install-skip:hover{color:#fff;border-color:rgba(255,255,255,.4);}
 
     /* ── Highlight colours ───────────────────────────────────── */
     .hl-yellow{background:#fff9c4!important;border-left-color:#f9a825!important;}
@@ -726,7 +695,149 @@
     }
     .more-item:last-child{border-bottom:none;}
     .more-item:hover{background:var(--bg-secondary);}
-  </style>
+
+    /* ── Scripture Summary UI refresh: visual layer only ───────── */
+    :root{--accent:#0F2235;--accent-light:#1b3853;--gold:#C9A84C;--reading-font:Inter,Arial,sans-serif;--reading-line-height:1.7}
+    body{font-family:var(--reading-font);background:var(--bg-primary);padding-bottom:74px}
+    .topbar.app-header{position:relative;z-index:10002;background:#0F2235;color:#fff;border:0;box-shadow:0 3px 16px rgba(7,19,31,.16);padding:0 18px;flex-shrink:0}
+    .header-main{min-height:76px;display:flex;align-items:center;gap:14px;max-width:1200px;margin:auto}
+    .header-brand{flex:1;min-width:0;text-align:left}
+    .header-brand h1{font:700 clamp(18px,3vw,23px)/1.2 Inter,Arial,sans-serif;letter-spacing:-.025em;color:#fff;margin:0 0 5px}
+    .header-brand p{font:italic 12px/1.4 Inter,Arial,sans-serif;color:#d7dfE7;white-space:normal}
+    .header-brand .verse-ref{color:#D8B65D;font-weight:600}
+    .header-icon{width:40px;height:40px;border:0;border-radius:10px;background:transparent;color:#fff;display:flex;align-items:center;justify-content:center;font:24px/1 Arial,sans-serif;cursor:pointer;flex-shrink:0}
+    .header-icon:hover{background:rgba(255,255,255,.1)}
+    .header-actions{display:flex;align-items:center;gap:5px}
+    .header-subrow{height:34px;display:flex;align-items:center;justify-content:flex-end;gap:8px;border-top:1px solid rgba(255,255,255,.1);max-width:1200px;margin:auto}
+    .version-label{font:11px Inter,Arial,sans-serif;color:#b8c4d0}
+    .version-pill{font:700 11px Inter,Arial,sans-serif;color:#172b3f;background:#e5c66d;border-radius:20px;padding:4px 10px;letter-spacing:.04em}
+    .more-btn{font-size:18px;letter-spacing:2px;color:#e5c66d}
+    .topbar-title,.topbar-btns{display:none}
+    .content{max-width:1200px;width:100%;margin:0 auto;flex:1;min-height:0}
+    .left,.right{padding:22px clamp(16px,3vw,32px)}
+    .panel-heading{font:700 20px Inter,Arial,sans-serif;border-bottom:1px solid var(--border-color);padding-bottom:12px}
+    .controls{margin:12px 0 18px}
+    #versionSelect{border:1px solid #d9c58a;border-radius:20px;background:var(--bg-scripture);padding:7px 14px;font-weight:700;color:var(--accent)}
+    .nav-buttons .nav-btn{border-radius:9px;padding:10px 15px}
+    #summaryContent,.verse,.verse-text,.cq-text,.cq-reply .cq-text{font-family:var(--reading-font)!important;line-height:var(--reading-line-height)!important}
+    #summaryContent p,#summaryContent li,.verse{line-height:var(--reading-line-height)!important}
+    .dropdown{left:0;top:calc(100% + 10px);max-height:min(70vh,560px);border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+    .settings-wrap{position:relative}
+    .settings-menu.appearance-menu{min-width:290px;width:min(340px,calc(100vw - 28px));padding:0;border-radius:14px;max-height:80vh;overflow:auto;background:var(--bg-scripture);color:var(--text-primary)}
+    .appearance-heading{padding:15px 17px 11px;font:700 14px Inter,Arial,sans-serif;border-bottom:1px solid var(--border-color);color:var(--text-primary)}
+    .appearance-menu .settings-toggle{padding:13px 17px;border-bottom:1px solid var(--border-color)}
+    .appearance-menu .si-icon{color:var(--gold)}
+    .appearance-control{padding:13px 17px;border-bottom:1px solid var(--border-color);font:13px Inter,Arial,sans-serif}
+    .appearance-control label{display:block;color:var(--text-primary);font-weight:650;margin-bottom:9px}
+    .appearance-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+    .appearance-row label{margin:0}
+    .appearance-row span{font-size:12px;color:var(--text-secondary)}
+    .font-slider-row{display:flex;align-items:center;gap:9px;color:var(--text-secondary);font-weight:700}
+    .font-slider-row .font-size-slider{flex:1;accent-color:var(--gold);min-width:0}
+    .font-plus{font-size:19px;color:var(--text-primary)}
+    .live-preview{margin:12px 14px 14px;padding:12px 13px;background:var(--bg-secondary);border:1px solid var(--border-color);border-radius:10px}
+    .live-preview .preview-caption{font:600 11px Inter,Arial,sans-serif;color:var(--text-secondary);margin-bottom:9px}
+    .live-preview p{font:16px/1.65 var(--reading-font);color:var(--text-primary);margin:0;transition:font-size .08s}
+    .appearance-control select{width:100%;padding:9px 10px;border-radius:8px;background:var(--bg-primary);color:var(--text-primary);border:1px solid var(--border-color)}
+    .navigation-drawer{position:fixed;z-index:10004;top:0;bottom:0;left:0;width:min(360px,88vw);background:var(--bg-scripture);color:var(--text-primary);box-shadow:10px 0 35px rgba(0,0,0,.22);transform:translateX(-105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:0 18px 16px;overflow-y:auto}
+    .navigation-drawer.open{transform:translateX(0)}
+    #menuOverlay{z-index:10000;background:rgba(4,13,23,.55)}
+    .dropdown{z-index:10003}
+    #menuOverlay.active{display:block}
+    .drawer-topline{height:64px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border-color);flex-shrink:0}
+    .drawer-mark{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#f4e8c4;color:#8b6c22;font-size:18px}
+    .drawer-topline strong{font:700 15px Inter,Arial,sans-serif;flex:1}
+    .drawer-topline button,.drawer-footer button{border:0;background:transparent;color:var(--text-secondary);font-size:24px;cursor:pointer;padding:6px}
+    .drawer-links{display:flex;flex-direction:column;padding:4px 0;flex:1}
+    .drawer-links button{display:flex;align-items:center;gap:15px;padding:13px 9px;border:0;background:transparent;text-align:left;color:var(--text-primary);font:500 15px Inter,Arial,sans-serif;border-radius:9px;cursor:pointer}
+    .drawer-links button:hover{background:var(--bg-secondary)}
+    .drawer-links button span{width:26px;text-align:center;font-size:22px;color:#7d858b}
+    .drawer-links button:last-child span{color:#bd9637}
+    .drawer-footer{border-top:1px solid var(--border-color);padding:12px 0 0;display:flex;align-items:center;gap:10px;font:12px Inter,Arial,sans-serif;color:var(--text-secondary)}
+    .drawer-avatar{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#f0e5c6;color:#ad8a35;font-weight:700}
+    .drawer-footer button{margin-left:auto;font-size:20px}
+    .bottom-navigation{position:fixed;z-index:9000;bottom:0;left:0;right:0;height:70px;background:var(--bg-scripture);border-top:1px solid var(--border-color);display:grid;grid-template-columns:repeat(4,1fr);padding:5px max(8px,env(safe-area-inset-left)) calc(5px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+    .bottom-nav-item{border:0;background:transparent;color:var(--text-secondary);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;border-radius:10px}
+    .bottom-nav-item span{font:25px/1 Arial,sans-serif}
+    .bottom-nav-item small{font:11px Inter,Arial,sans-serif}
+    .bottom-nav-item.active{background:rgba(201,168,76,.16);color:#a47e25}
+    .votd-btn{font-size:17px}
+    @media(max-width:600px){.topbar.app-header{padding:0 12px}.header-main{min-height:70px;gap:8px}.header-icon{width:36px;height:36px}.header-brand h1{font-size:18px}.header-brand p{font-size:10px}.header-subrow{height:30px}.left,.right{padding:17px 15px 24px}.navigation-drawer{padding-left:15px;padding-right:15px}.bottom-navigation{height:68px}}
+    @media(min-width:900px){.navigation-drawer{width:360px}.bottom-navigation{left:50%;right:auto;transform:translateX(-50%);width:min(100%,1200px);border-left:1px solid var(--border-color);border-right:1px solid var(--border-color);border-radius:14px 14px 0 0}}
+
+    /* ── Navy, gold and cream theme ── */
+    :root{--accent:#1c2b3a;--accent-light:#2a3f54;--bg-primary:#f7f6f1}
+    body{height:100vh;height:100dvh;box-sizing:border-box}
+    .topbar.app-header{background:#1c2b3a;border-bottom:3px solid var(--gold)}
+    .header-subrow,.votd-btn{display:none}
+    .chapter-pill{border:0;border-radius:20px;background:#fff;color:#1c2b3a;font:600 14px Inter,Arial,sans-serif;padding:8px 12px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-right:auto;cursor:pointer}
+    .header-main .controls label{display:none}
+    body:not(.on-home) .header-brand,body.on-home .chapter-pill,body.on-home .header-main .controls{display:none!important}
+    body.on-home .header-main{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"menu . actions" "brand brand brand";gap:0;padding:6px 0 14px}
+    body.on-home .header-main>.header-icon{grid-area:menu}
+    body.on-home .header-actions{grid-area:actions}
+    body.on-home .header-brand{grid-area:brand;text-align:center}
+    .header-brand h1{font:600 clamp(24px,8vw,40px)/1.2 'Cinzel',Georgia,serif;letter-spacing:0;white-space:nowrap}
+    .header-brand p{font:italic clamp(11px,3.5vw,17px)/1.4 'Lora',Georgia,serif;white-space:nowrap}
+    #homeScreen{display:none;flex:1;min-height:0;overflow-y:auto;padding:18px 16px;width:100%;max-width:640px;margin:0 auto;box-sizing:border-box}
+    body.on-home #homeScreen{display:block}
+    body.on-home .content{display:none}
+    .home-card{display:block;width:100%;box-sizing:border-box;text-align:left;border:1px solid var(--border-color);border-radius:16px;background:var(--bg-scripture);color:var(--text-primary);padding:18px;margin-bottom:14px;font:16px Inter,Arial,sans-serif;cursor:pointer}
+    .home-card strong{display:block;font:600 26px 'Lora',Georgia,serif;margin-top:4px}
+    .home-card.hero{background:#1c2b3a;border-color:#1c2b3a;color:#fff}
+    .home-card.hero strong{color:var(--gold)}
+    .home-by{text-align:center;color:var(--text-secondary);font:14px Inter,Arial,sans-serif;margin-top:24px}
+    .bottom-navigation{background:#1c2b3a;border-top:3px solid var(--gold);padding-left:6px;padding-right:6px;box-sizing:border-box}
+    .bottom-nav-item{color:#b6bfcc;border-radius:10px;margin:5px 2px}
+    .bottom-nav-item.active{background:var(--gold);color:#1c2b3a}
+    body.on-home .bottom-nav-item.active{background:transparent;color:#b6bfcc}
+    @media(max-width:600px){
+      body:not(.on-home) .header-main{gap:4px}
+      body:not(.on-home) .header-main .header-icon{width:30px}
+      body:not(.on-home) .header-actions{gap:2px}
+      .header-main .controls select{padding:6px 2px;width:auto;min-width:74px}
+      .chapter-pill{font-size:13px;padding:8px 10px}
+    }
+    @media(orientation:portrait) and (max-width:900px){
+      .content{flex-direction:column}
+      .left.split,.right.split{width:100%;flex:1 1 0;min-height:0;box-sizing:border-box}
+      .left.split{border-right:0;border-bottom:3px solid var(--gold)}
+      .left.hidden{flex:0 0 0;height:0}
+      .left:not(.split):not(.hidden){flex:1;min-height:0}
+      .right:not(.split):not(.full){flex:0 0 0;height:0}
+      .right.full{flex:1;min-height:0}
+      .left.split,.right.split{padding:10px 15px}
+      .split .nav-buttons,.right.split #backToBooksBtn,.left.split .panel-heading{display:none!important}
+    }
+
+    /* ── Panels stay fully on screen ── */
+    html,body{width:100%;max-width:100%;overflow-x:hidden}
+    .dropdown,.settings-menu.appearance-menu{position:fixed;top:calc(env(safe-area-inset-top,0px) + 70px);bottom:auto;left:8px;right:8px;margin:0 auto;width:auto;min-width:0;max-width:440px;box-sizing:border-box;max-height:calc(100vh - 160px);max-height:calc(100dvh - 160px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+    body.on-home .dropdown,body.on-home .settings-menu.appearance-menu{top:64px}
+    .panel-close-row{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:6px 8px 6px 16px;background:#1c2b3a;color:#fff;font:600 15px Inter,Arial,sans-serif}
+    .panel-close{border:0;border-radius:10px;width:40px;height:40px;background:rgba(255,255,255,.12);color:#fff;font-size:22px;cursor:pointer}
+    .appearance-menu .appearance-heading{display:none}
+    #dropdownMenu #booksList{padding:0 10px 10px;box-sizing:border-box}
+    /* ── Framed Bible page ── */
+    .right.full,.right.split{box-sizing:border-box;overflow-x:hidden;background:var(--bg-primary)}
+    .right.full{padding:12px}
+    #chapterContent{background:var(--bg-scripture);border:1px solid var(--border-color);border-top:3px solid var(--gold);border-radius:14px;padding:8px 6px;overflow-wrap:break-word}
+    #chapterContent .verse{padding:7px 8px 7px 34px}
+    #chapterContent .verse-number{left:6px;min-width:0}
+    .right #backToBooksBtn{display:none!important}
+
+    /* ── Dark mode version picker ── */
+    body.dark-mode #versionSelect,body.dark-mode #versionSelect option{background:var(--gold);color:#1c2b3a;border-color:var(--gold)}
+    /* ── Chapter title sits flush under the header ── */
+    .right.full,.right.split{padding-top:0!important}
+    .right .panel-heading{top:0;margin:0 0 10px;padding:12px 2px 8px;background:var(--bg-primary)}
+    /* ── Search scope ── */
+    .search-scope{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 10px}
+    .search-scope button{flex:1 1 auto;min-height:36px;border:1px solid var(--border-color);border-radius:18px;background:transparent;color:inherit;font:600 12px Inter,Arial,sans-serif;padding:0 10px;cursor:pointer}
+    .search-scope button.active{background:var(--gold);border-color:var(--gold);color:#1c2b3a}
+    .search-scope button:disabled{opacity:.4}
+
+</style>
   <!-- Firebase -->
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
@@ -735,69 +846,85 @@
 <body>
 
 <div id="menuOverlay" onclick="closeMenu()"></div>
+<aside class="navigation-drawer" id="navigationDrawer" aria-label="Main navigation">
+  <div class="drawer-topline"><span class="drawer-mark">📖</span><strong>Scripture Summaries</strong><button onclick="closeMenu()" aria-label="Close menu">×</button></div>
+  <nav class="drawer-links">
+    <button onclick="goHome()"><span>⌂</span>Home</button>
+    <button onclick="openBhPanel('bookmarks');closeMenu()"><span>♧</span>Bookmarks</button>
+    <button onclick="openBhPanel('notes');closeMenu()"><span>▤</span>Notes</button>
+    <button onclick="openBhPanel('highlights');closeMenu()"><span>▧</span>Highlights</button>
+    <button onclick="openBhPanel('summaryhl');closeMenu()"><span>▤</span>Saved Summaries</button>
+    <button onclick="closeMenu();showVerseOfDay()"><span>🪔</span>Verse of the Day</button>
+  </nav>
+</aside>
 
-<!-- Top bar: two rows -->
-<div class="topbar">
-  <!-- Row 1: Chalkboard title + icon -->
-  <div class="topbar-title">
-    <div class="chalkboard">
-      <span class="chalkboard-icon">📖</span>
-      <div>
-        <h1>BIBLE SUMMARIES BY MATEO THE PREACHER</h1>
-        <p>"Study to shew thyself approved unto God…" — <span class="verse-ref">2 Timothy 2:15</span></p>
-      </div>
+<!-- Refined application header -->
+<header class="topbar app-header">
+  <div class="header-main">
+    <button class="header-icon" onclick="toggleMenu()" aria-label="Open menu" title="Menu">☰</button>
+    <button class="chapter-pill" id="chapterPill" onclick="event.stopPropagation();toggleBookBrowser()">Choose a book ▾</button>
+    <div class="header-brand">
+      <h1>Bible Summaries</h1>
+      <p>“Study to shew thyself approved…” <span class="verse-ref">— 2 Tim 2:15</span></p>
     </div>
-  </div>
-  <!-- Row 2: Buttons -->
-  <div class="topbar-btns">
-    <div class="menu-wrapper">
-      <button class="menu-btn" onclick="toggleMenu()">☰ Menu</button>
-      <div class="dropdown" id="dropdownMenu">
-        <div class="dropdown-search">
-          <input type="text" id="searchInput" placeholder="Search books or verses…" autocomplete="off">
+    <div class="header-actions">
+      <div class="menu-wrapper">
+        <button class="header-icon" onclick="toggleBookBrowser()" aria-label="Search Scripture" title="Search books and verses">⌕</button>
+        <div class="dropdown" id="dropdownMenu">
+          <div class="panel-close-row"><span>Find a passage</span><button type="button" class="panel-close" onclick="event.stopPropagation();closeMenu()" aria-label="Close search">×</button></div>
+          <div class="dropdown-search"><input type="text" id="searchInput" placeholder="Search books or verses…" autocomplete="off"></div>
+          <div class="search-scope" role="group" aria-label="Where to search">
+            <button type="button" class="active" data-scope="all">Whole Bible</button><button type="button" data-scope="old">Old Test.</button><button type="button" data-scope="new">New Test.</button><button type="button" data-scope="book" id="scopeBook">This book</button>
+          </div>
+          <div id="searchResults" style="display:none;"></div>
+          <div id="booksBrowse">
+            <ul class="testament-tabs">
+              <li id="tabOld" class="active" onclick="showBooks('old')">Old Testament</li>
+              <li id="tabNew" onclick="showBooks('new')">New Testament</li>
+            </ul>
+            <div id="booksList"></div>
+          </div>
         </div>
-        <div id="searchResults" style="display:none;"></div>
-        <div id="booksBrowse">
-          <ul class="testament-tabs">
-            <li id="tabOld" class="active" onclick="showBooks('old')">Old Testament</li>
-            <li id="tabNew" onclick="showBooks('new')">New Testament</li>
-          </ul>
-          <div id="booksList"></div>
-        </div>
       </div>
-    </div>
-
-    <div class="view-toggle">
-      <button id="btnSummary"   onclick="setView('summary')"   class="active">📝 <span class="btn-label">Summary</span></button>
-      <button id="btnSplit"     onclick="setView('split')">⚡ <span class="btn-label">Split</span></button>
-      <button id="btnScripture" onclick="setView('scripture')">📖 <span class="btn-label">Scripture</span></button>
-    </div>
-
-    <div class="topbar-right">
-      <button class="votd-btn" onclick="showVerseOfDay()" title="Verse of the Day">✨</button>
+      <button class="header-icon votd-btn" onclick="showVerseOfDay()" aria-label="Verse of the Day" title="Verse of the Day">🪔</button>
       <div class="settings-wrap">
-        <button class="settings-btn" onclick="toggleSettingsMenu()" title="More" style="font-size:20px;font-weight:900;color:#c9a84c;letter-spacing:2px;">⋯</button>
-        <div class="settings-menu" id="settingsMenu">
-          <button class="settings-item" onclick="openBhPanel('bookmarks');closeSettingsMenu()">
-            <span class="si-icon">🔖</span>
-            <span><span class="si-label">Bookmarks</span><span class="si-sub">Highlights &amp; Notes</span></span>
-          </button>
-          <button class="settings-item" onclick="openFontCtrl();closeSettingsMenu()">
-            <span class="si-icon" style="font-size:14px;font-weight:700;font-family:Arial,sans-serif;color:var(--gold);">A↕</span>
-            <span><span class="si-label">Font Size</span><span class="si-sub">Adjust text size</span></span>
-          </button>
+        <button class="header-icon more-btn" onclick="toggleSettingsMenu()" aria-label="Reading appearance" title="More">•••</button>
+        <div class="settings-menu appearance-menu" id="settingsMenu">
+          <div class="panel-close-row"><span>Reading appearance</span><button type="button" class="panel-close" onclick="event.stopPropagation();closeSettingsMenu()" aria-label="Close settings">×</button></div>
+          <div class="appearance-heading">Reading appearance</div>
           <div class="settings-toggle" onclick="toggleDarkMode();updateDarkToggle()">
-            <div class="st-left">
-              <span class="si-icon">🌙</span>
-              <span class="si-label">Dark Mode</span>
-            </div>
+            <div class="st-left"><span class="si-icon">◐</span><span class="si-label">Dark Mode</span></div>
             <div class="toggle-pill" id="darkTogglePill"></div>
+          </div>
+          <div class="appearance-control">
+            <div class="appearance-row"><label for="appearanceFontSlider">Font Size</label><span id="fontSizeLabel">16pt</span></div>
+            <div class="font-slider-row"><span>A−</span><input class="font-size-slider" type="range" id="appearanceFontSlider" min="12" max="24" step="1" value="16" oninput="setFontSize(this.value)"><span class="font-plus">A+</span></div>
+          </div>
+          <div class="font-size-preview live-preview">
+            <div class="preview-caption" id="livePreviewLabel">Live Preview - Medium • 16pt</div>
+            <p id="fontPreviewText">Thy word is a lamp unto my feet, and a light unto my path.</p>
+          </div>
+          <div class="appearance-control">
+            <label for="fontFamilySelect">Font Family</label>
+            <select id="fontFamilySelect" onchange="setReadingFont(this.value)"><option value="Inter">Inter</option><option value="Serif">Serif</option></select>
+          </div>
+          <div class="appearance-control">
+            <label for="lineSpacingSelect">Line Spacing</label>
+            <select id="lineSpacingSelect" onchange="setLineSpacing(this.value)"><option value="1.5">Compact</option><option value="1.7" selected>Comfortable</option><option value="1.9">Relaxed</option><option value="2.1">Wide</option></select>
           </div>
         </div>
       </div>
     </div>
   </div>
-</div>
+  <div class="header-subrow"><span class="version-label">Bible Version</span><span class="version-pill" id="versionPillLabel">KJV</span></div>
+</header>
+
+<!-- Home screen -->
+<section id="homeScreen">
+  <button class="home-card hero" id="homeContinue" onclick="event.stopPropagation();homeContinueReading()">Continue reading<strong id="homeContinueLabel"></strong></button>
+  <button class="home-card" onclick="event.stopPropagation();showVerseOfDay()">🪔 Verse of the Day<strong>Read today’s verse</strong></button>
+  <p class="home-by">By Mateo the Preacher</p>
+</section>
 
 <!-- Main content -->
 <div class="content">
@@ -817,8 +944,8 @@
       <button onclick="closeSummarySearch()" title="Close">✕</button>
     </div>
     <div class="nav-buttons">
-      <button class="nav-btn" id="prevBtn" onclick="navigateChapter(-1)" disabled>← Previous</button>
-      <button class="nav-btn" id="nextBtn" onclick="navigateChapter(1)"  disabled>Next →</button>
+      <button class="nav-btn" id="prevBtn" onclick="prevChapter()" disabled>← Previous</button>
+      <button class="nav-btn" id="nextBtn" onclick="nextChapter()"  disabled>Next →</button>
     </div>
     <div class="controls">
       <label>Version:</label>
@@ -872,9 +999,10 @@
   <div class="right" id="rightPanel">
     <div class="panel-heading" id="chapterHeading">Chapter Text</div>
     <div class="nav-buttons">
-      <button class="nav-btn" onclick="navigateChapter(-1)">← Previous</button>
-      <button class="nav-btn" onclick="navigateChapter(1)">Next →</button>
+      <button class="nav-btn" onclick="prevChapter()">← Previous</button>
+      <button class="nav-btn" onclick="nextChapter()">Next →</button>
     </div>
+    <button id="backToBooksBtn" class="nav-btn" onclick="backToBooks()" style="display:none;margin:0 0 12px;">← Back to Books</button>
     <div class="chapter-content" id="chapterContent"></div>
     <!-- Questions moved to left panel cq-section -->
   </div>
@@ -893,7 +1021,7 @@
 <div class="modal-overlay" id="votdModal">
   <div class="modal">
     <button class="modal-close" onclick="closeVotd()">✕</button>
-    <div class="votd-label">✨ Verse of the Day</div>
+    <div class="votd-label">🪔 Verse of the Day</div>
     <div class="votd-text" id="votdText">Loading…</div>
     <div class="votd-ref"  id="votdRef"></div>
     <button class="modal-btn" onclick="closeVotd()">Amen 🙏</button>
@@ -1022,7 +1150,7 @@
 
   // ── Auto-update checker ───────────────────────────────────────
   const STORED_VERSION_KEY = 'app-version';
-  const CACHE_NAME = 'bible-summaries-v6'; // keep in sync with service-worker.js's CACHE_NAME
+  const CACHE_NAME = 'bible-summaries-v8'; // keep in sync with service-worker.js's CACHE_NAME
   const summaryCache = {};
 
   // Generic app-version bump (code/feature updates) — unrelated to book content.
@@ -1280,6 +1408,8 @@
   // ── View toggle ───────────────────────────────────────────────
   function setView(view) {
     currentView = view;
+    document.body.classList.remove('on-home');
+    localStorage.setItem('last-view', view);
     const left  = document.getElementById('leftPanel');
     const right = document.getElementById('rightPanel');
     left.className  = 'left';
@@ -1292,69 +1422,102 @@
       if (currentChapter) loadChapter();
     }
     ['summary','split','scripture'].forEach(v => {
-      document.getElementById('btn' + v.charAt(0).toUpperCase() + v.slice(1))
-        .classList.toggle('active', v === view);
+      const topButton = document.getElementById('btn' + v.charAt(0).toUpperCase() + v.slice(1));
+      if (topButton) topButton.classList.toggle('active', v === view);
+      const bottomButton = document.getElementById('bottom' + v.charAt(0).toUpperCase() + v.slice(1));
+      if (bottomButton) bottomButton.classList.toggle('active', v === view);
     });
   }
 
   // ── Menu ──────────────────────────────────────────────────────
   function toggleMenu() {
-    const menu    = document.getElementById('dropdownMenu');
+    const drawer = document.getElementById('navigationDrawer');
     const overlay = document.getElementById('menuOverlay');
-    const opening = !menu.classList.contains('open');
-    menu.classList.toggle('open', opening);
+    const opening = !drawer.classList.contains('open');
+    drawer.classList.toggle('open', opening);
     overlay.classList.toggle('active', opening);
   }
   function closeMenu() {
-    document.getElementById('dropdownMenu').classList.remove('open');
-    document.getElementById('menuOverlay').classList.remove('active');
+    const drawer = document.getElementById('navigationDrawer');
+    const overlay = document.getElementById('menuOverlay');
+    if (drawer) drawer.classList.remove('open');
+    const bookMenu = document.getElementById('dropdownMenu');
+    if (bookMenu) bookMenu.classList.remove('open');
+    if (overlay) overlay.classList.remove('active');
   }
   function toggleDarkMode() { document.body.classList.toggle('dark-mode'); updateDarkToggle(); }
 
   // ── Books ─────────────────────────────────────────────────────
-  function showBooks(testament) {
+  // Bible navigation: Testament -> Book -> Chapter -> Reading
+  function selectTestament(testament) { showBookList(testament); }
+
+  function showBookList(testament = currentTestament || 'old') {
     currentTestament = testament;
-    document.getElementById('tabOld').classList.toggle('active', testament==='old');
-    document.getElementById('tabNew').classList.toggle('active', testament==='new');
-    document.querySelectorAll('.chapter-list').forEach(el => el.remove());
+    document.getElementById('tabOld').classList.toggle('active', testament === 'old');
+    document.getElementById('tabNew').classList.toggle('active', testament === 'new');
+    const list = document.getElementById('booksList');
+    list.innerHTML = '';
     const ul = document.createElement('ul');
+    ul.className = 'book-list';
     Object.keys(bibleStructure[testament]).forEach(book => {
       const li = document.createElement('li');
-      li.textContent = book; li.dataset.book = book;
+      li.textContent = book;
+      li.dataset.book = book;
       if (book === currentBook) li.classList.add('active-book');
-      li.addEventListener('click', e => { e.stopPropagation(); toggleChapterList(testament, book, li); });
+      li.addEventListener('click', e => { e.stopPropagation(); selectBook(book); });
       ul.appendChild(li);
     });
-    const bl = document.getElementById('booksList');
-    bl.innerHTML = ''; bl.appendChild(ul);
+    list.appendChild(ul);
+    const back = document.getElementById('bookNavBack');
+    if (back) back.remove();
+    const heading = document.getElementById('booksBrowse');
+    heading.dataset.step = 'books';
   }
 
-  function toggleChapterList(testament, book, bookLi) {
-    const next = bookLi.nextElementSibling;
-    if (next && next.classList.contains('chapter-list')) {
-      next.remove(); bookLi.classList.remove('active-book'); return;
+  function showBooks(testament) { showBookList(testament); }
+
+  function selectBook(bookName) { showChapterList(bookName); }
+
+  function showChapterList(book) {
+    currentBook = book;
+    currentTestament = bibleStructure.old[book] ? 'old' : 'new';
+    document.getElementById('tabOld').classList.toggle('active', currentTestament === 'old');
+    document.getElementById('tabNew').classList.toggle('active', currentTestament === 'new');
+    const list = document.getElementById('booksList');
+    list.innerHTML = '';
+    const back = document.createElement('button');
+    back.id = 'bookNavBack'; back.className = 'nav-btn';
+    back.textContent = '← Back to Books';
+    back.style.cssText = 'width:100%;margin:8px 0 12px;';
+    back.addEventListener('click', () => showBookList(currentTestament));
+    list.appendChild(back);
+    const title = document.createElement('h3');
+    title.textContent = `${book} — Select a Chapter`;
+    title.style.cssText = 'margin:8px 0 12px;color:var(--text-primary);';
+    list.appendChild(title);
+    const grid = document.createElement('div');
+    grid.className = 'chapter-picker-grid';
+    grid.style.cssText = 'display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding-bottom:14px;';
+    const count = bibleStructure[currentTestament][book];
+    for (let chapter = 1; chapter <= count; chapter++) {
+      const button = document.createElement('button');
+      button.type = 'button'; button.className = 'nav-btn chapter-picker-button';
+      button.textContent = chapter;
+      button.style.cssText = 'min-height:42px;padding:8px 4px;';
+      button.addEventListener('click', () => selectChapter(book, chapter));
+      grid.appendChild(button);
     }
-    document.querySelectorAll('.chapter-list').forEach(el => el.remove());
-    document.querySelectorAll('#booksList li.active-book').forEach(el => el.classList.remove('active-book'));
-    bookLi.classList.add('active-book');
-    const count = bibleStructure[testament][book];
-    const ul = document.createElement('ul');
-    ul.className = 'chapter-list';
-    for (let i = 1; i <= count; i++) {
-      const li = document.createElement('li');
-      li.textContent = `Chapter ${i}`;
-      if (book === currentBook && i === currentChapterNum) li.classList.add('selected');
-      const chNum = i;
-      li.addEventListener('click', e => {
-        e.stopPropagation();
-        ul.querySelectorAll('li').forEach(x => x.classList.remove('selected'));
-        li.classList.add('selected');
-        selectChapter(book, chNum);
-      });
-      ul.appendChild(li);
-    }
-    bookLi.insertAdjacentElement('afterend', ul);
+    list.appendChild(grid);
+    document.getElementById('booksBrowse').dataset.step = 'chapters';
   }
+
+  function backToBooks() {
+    showBookList(currentTestament || (bibleStructure.old[currentBook] ? 'old' : 'new'));
+    const dropdown = document.getElementById('dropdownMenu');
+    if (dropdown) dropdown.classList.add('open');
+  }
+
+  function toggleChapterList(testament, book, bookLi) { selectBook(book); }
 
   function continueReading() {
     const book = localStorage.getItem('last-book');
@@ -1384,13 +1547,21 @@
     document.getElementById('welcomeCard').style.display = 'none';
     currentBook = book; currentChapterNum = chNum;
     currentChapter = `${book} ${chNum}`;
+    document.body.classList.remove('on-home');
+    document.getElementById('chapterPill').textContent = `${currentChapter} ▾`;
     currentTestament = bibleStructure.old[book] ? 'old' : 'new';
     const maxCh = bibleStructure[currentTestament][book];
-    document.getElementById('prevBtn').disabled = chNum <= 1;
-    document.getElementById('nextBtn').disabled = chNum >= maxCh;
+    const canonicalBooks = [...Object.keys(bibleStructure.old), ...Object.keys(bibleStructure.new)];
+    const bookIndex = canonicalBooks.indexOf(book);
+    document.getElementById('prevBtn').disabled = bookIndex === 0 && chNum === 1;
+    document.getElementById('nextBtn').disabled = bookIndex === canonicalBooks.length - 1 && chNum === maxCh;
     closeMenu();
+    const backBtn = document.getElementById('backToBooksBtn');
+    if (backBtn) backBtn.style.display = 'inline-flex';
+    const wasSummaryView = currentView === 'summary';
+    if (wasSummaryView) setView('scripture');
     loadSummary(book, chNum, navDir);
-    if (currentView === 'split' || currentView === 'scripture') loadChapter(navDir);
+    if (!wasSummaryView && (currentView === 'split' || currentView === 'scripture')) loadChapter(navDir);
     initCqSection();
     localStorage.setItem('last-book', book);
     localStorage.setItem('last-chapter', chNum);
@@ -1482,7 +1653,7 @@
     if (!currentBook) return;
     const content = document.getElementById('chapterContent');
     const version = document.getElementById('versionSelect').value;
-    document.getElementById('chapterHeading').textContent = `${currentChapter} (${version.toUpperCase()})`;
+    document.getElementById('chapterHeading').textContent = `${currentBook} ${currentChapterNum} · ${version.toUpperCase()}`;
     content.innerHTML = '<p style="color:#888;font-style:italic">Loading…</p>';
     try {
       const bible   = await loadBibleVersion(version);
@@ -1503,21 +1674,33 @@
   }
 
   function onVersionChange() {
-    if ((currentView==='split'||currentView==='scripture') && currentChapter) loadChapter();
+    const version = document.getElementById('versionSelect').value || 'kjv';
+    const pill = document.getElementById('versionPillLabel');
+    if (pill) pill.textContent = version.toUpperCase();
+    if (currentChapter) loadChapter();
   }
+
+  function prevChapter() { navigateChapter(-1); }
+  function nextChapter() { navigateChapter(1); }
 
   function navigateChapter(dir) {
     if (!currentBook) return;
+    const books = [...Object.keys(bibleStructure.old), ...Object.keys(bibleStructure.new)];
+    const currentIndex = books.indexOf(currentBook);
     const maxCh = bibleStructure[currentTestament][currentBook];
-    const next  = currentChapterNum + dir;
-    if (next<1||next>maxCh) return;
-    const chList = document.querySelector('.chapter-list');
-    if (chList) {
-      chList.querySelectorAll('li').forEach(x => x.classList.remove('selected'));
-      const t = chList.querySelectorAll('li')[next-1];
-      if (t) t.classList.add('selected');
+    let targetBook = currentBook;
+    let targetChapter = currentChapterNum + dir;
+    if (targetChapter < 1) {
+      if (currentIndex <= 0) return;
+      targetBook = books[currentIndex - 1];
+      const targetTestament = bibleStructure.old[targetBook] ? 'old' : 'new';
+      targetChapter = bibleStructure[targetTestament][targetBook];
+    } else if (targetChapter > maxCh) {
+      if (currentIndex >= books.length - 1) return;
+      targetBook = books[currentIndex + 1];
+      targetChapter = 1;
     }
-    selectChapter(currentBook, next, dir);
+    selectChapter(targetBook, targetChapter, dir);
   }
 
   // ── Slide transition + swipe navigation ─────────────────────────
@@ -1555,6 +1738,30 @@
   }
 
   let searchTimer = null;
+  let searchScope = 'all';
+
+  function inSearchScope(book) {
+    if (searchScope === 'book') return book === currentBook;
+    if (searchScope === 'old') return !!bibleStructure.old[book];
+    if (searchScope === 'new') return !!bibleStructure.new[book];
+    return true;
+  }
+
+  // Name the open book on its button, and fall back if there is none.
+  function refreshSearchScope() {
+    const button = document.getElementById('scopeBook');
+    button.disabled = !currentBook;
+    button.textContent = currentBook || 'This book';
+  }
+
+  document.querySelectorAll('.search-scope button').forEach(button => {
+    button.addEventListener('click', e => {
+      e.stopPropagation();
+      searchScope = button.dataset.scope;
+      document.querySelectorAll('.search-scope button').forEach(b => b.classList.toggle('active', b === button));
+      document.getElementById('searchInput').dispatchEvent(new Event('input'));
+    });
+  });
 
   document.getElementById('searchInput').addEventListener('input', function() {
     const q = this.value.trim();
@@ -1572,7 +1779,9 @@
     searchTimer = setTimeout(() => runSearch(q), 400);
   });
 
-  async function runSearch(q) {
+  function showMoreResults(encoded) { runSearch(decodeURIComponent(encoded), true); }
+
+  async function runSearch(q, showAll = false) {
     const ql = q.toLowerCase();
     const results = document.getElementById('searchResults');
     let html = '';
@@ -1582,7 +1791,7 @@
       ...Object.keys(bibleStructure.old).map(b => ({book:b, testament:'Old Testament'})),
       ...Object.keys(bibleStructure.new).map(b => ({book:b, testament:'New Testament'})),
     ];
-    const bookMatches = allBooks.filter(b => b.book.toLowerCase().includes(ql));
+    const bookMatches = allBooks.filter(b => inSearchScope(b.book) && b.book.toLowerCase().includes(ql));
     if (bookMatches.length) {
       html += '<div class="search-section-title">📚 Books</div>';
       html += bookMatches.map(b => `
@@ -1599,9 +1808,10 @@
         const bible   = await loadBibleVersion(version);
         const matches = [];
         for (const key of Object.keys(bible)) {
+          const [book, chapter] = key.split(':');
+          if (!inSearchScope(book)) continue;
           for (const v of bible[key]) {
             if (v.text.toLowerCase().includes(ql)) {
-              const [book, chapter] = key.split(':');
               matches.push({ book, chapter: parseInt(chapter), verse: v.verse, text: v.text });
               if (matches.length >= 50) break;
             }
@@ -1609,7 +1819,7 @@
           if (matches.length >= 50) break;
         }
         if (matches.length) {
-          const shown = matches.slice(0, 15);
+          const shown = showAll ? matches : matches.slice(0, 15);
           html += `<div class="search-section-title">📖 Verses (${matches.length}${matches.length===50?'+':''} found)</div>`;
           html += shown.map(m => {
             const highlighted = esc(m.text).replace(
@@ -1622,7 +1832,7 @@
               <div class="svr-text">${highlighted}</div>
             </div>`;
           }).join('');
-          if (matches.length > 15) {
+          if (!showAll && matches.length > 15) {
             html += `<div class="search-more" onclick="showMoreResults('${encodeURIComponent(q)}')">Show all ${matches.length} results ↓</div>`;
           }
         } else if (!bookMatches.length) {
@@ -1639,98 +1849,32 @@
 
   function searchSelectBook(book) {
     const testament = bibleStructure.old[book] ? 'old' : 'new';
-    showBooks(testament);
+    showBookList(testament);
     document.getElementById('searchInput').value = '';
     document.getElementById('searchResults').style.display = 'none';
     document.getElementById('booksBrowse').style.display = 'block';
-    // Switch to scripture view so Bible panel is visible
-    if (currentView === 'summary') setView('scripture');
-    closeMenu();
-    setTimeout(() => {
-      const bookLi = [...document.querySelectorAll('#booksList > ul > li')]
-        .find(li => li.dataset.book === book);
-      if (bookLi) {
-        bookLi.click();
-        // Auto-select chapter 1
-        setTimeout(() => {
-          const chLi = document.querySelectorAll('.chapter-list li')[0];
-          if (chLi) chLi.click();
-        }, 120);
-      }
-    }, 50);
+    showChapterList(book);
+    document.getElementById('dropdownMenu').classList.add('open');
+    document.getElementById('menuOverlay').classList.add('active');
   }
 
   function searchSelectVerse(book, chapter, verse) {
-    closeMenu();
     document.getElementById('searchInput').value = '';
     document.getElementById('searchResults').style.display = 'none';
     document.getElementById('booksBrowse').style.display = 'block';
-    // Switch to scripture view so Bible panel is visible
-    if (currentView === 'summary') setView('scripture');
-    // Navigate to chapter then scroll to verse
-    const testament = bibleStructure.old[book] ? 'old' : 'new';
-    showBooks(testament);
+    showChapterList(book);
+    closeMenu();
+    selectChapter(book, chapter);
     setTimeout(() => {
-      const bookLi = [...document.querySelectorAll('#booksList > ul > li')]
-        .find(li => li.dataset.book === book);
-      if (bookLi) {
-        bookLi.click();
-        setTimeout(() => {
-          const chLi = document.querySelectorAll('.chapter-list li')[chapter - 1];
-          if (chLi) {
-            chLi.click();
-            // Wait for chapter to load then scroll to verse
-            setTimeout(() => {
-              const rightPanel = document.getElementById('rightPanel');
-              const verseEls   = document.querySelectorAll('#chapterContent .verse');
-              const target     = [...verseEls].find(el => parseInt(el.querySelector('.verse-number')?.textContent) === verse);
-              if (target) {
-                target.scrollIntoView({behavior:'smooth', block:'center'});
-                // Flash highlight so user can spot it
-                target.style.transition = 'background .3s';
-                target.style.background = '#fff9c4';
-                setTimeout(() => target.style.background = '', 2500);
-              }
-            }, 800);
-          }
-        }, 150);
+      const verseEls = document.querySelectorAll('#chapterContent .verse');
+      const target = [...verseEls].find(el => parseInt(el.querySelector('.verse-number')?.textContent) === verse);
+      if (target) {
+        target.scrollIntoView({behavior:'smooth', block:'center'});
+        target.style.transition = 'background .3s';
+        target.style.background = 'rgba(201,168,76,.28)';
+        setTimeout(() => target.style.background = '', 1800);
       }
-    }, 80);
-  }
-
-  function showMoreResults(encodedQ) {
-    // Expand to show all results inline
-    const q = decodeURIComponent(encodedQ);
-    runSearchFull(q);
-  }
-
-  async function runSearchFull(q) {
-    const ql = q.toLowerCase();
-    const version = document.getElementById('versionSelect').value;
-    const bible   = await loadBibleVersion(version);
-    const matches = [];
-    for (const key of Object.keys(bible)) {
-      for (const v of bible[key]) {
-        if (v.text.toLowerCase().includes(ql)) {
-          const [book, chapter] = key.split(':');
-          matches.push({ book, chapter: parseInt(chapter), verse: v.verse, text: v.text });
-        }
-      }
-    }
-    const results = document.getElementById('searchResults');
-    let html = `<div class="search-section-title">📖 All verses (${matches.length} found)</div>`;
-    html += matches.map(m => {
-      const highlighted = esc(m.text).replace(
-        new RegExp(escRe(esc(q)), 'gi'),
-        match => `<mark>${match}</mark>`
-      );
-      return `
-      <div class="search-verse-result" onclick="searchSelectVerse('${m.book}',${m.chapter},${m.verse})">
-        <div class="svr-ref">${m.book} ${m.chapter}:${m.verse} (${version.toUpperCase()})</div>
-        <div class="svr-text">${highlighted}</div>
-      </div>`;
-    }).join('');
-    results.innerHTML = html;
+    }, 450);
   }
 
   // ── Firebase init ────────────────────────────────────────────
@@ -1979,72 +2123,6 @@
 
   // ── Init ──────────────────────────────────────────────────────
 
-  // ── Install tutorial modal ────────────────────────────────────
-  const INSTALL_STEPS = {
-    android: [
-      { num:1, title:"Open in Chrome",       desc:"Make sure you're viewing this page in Chrome on your Android device.", icon:"Chrome browser" },
-      { num:2, title:"Tap the Menu",         desc:"Tap the three dots ⋮ in the top-right corner of Chrome.", icon:"⋮  Menu" },
-      { num:3, title:"Add to Home Screen",   desc:'Scroll down and tap "Add to Home screen" or "Install app".', icon:"⊕ Add to Home screen" },
-      { num:4, title:"Confirm Install",      desc:'Tap "Add" or "Install" in the popup. The app icon will appear on your home screen!', icon:"✓ Install" },
-    ],
-    ios: [
-      { num:1, title:"Open in Safari",       desc:"Make sure you're viewing this page in Safari on your iPhone or iPad.", icon:"Safari browser" },
-      { num:2, title:"Tap the Share button", desc:"Tap the Share icon (□↑) at the bottom of Safari.", icon:"□↑ Share" },
-      { num:3, title:"Add to Home Screen",   desc:'Scroll through the options and tap "Add to Home Screen".', icon:"⊕ Add to Home Screen" },
-      { num:4, title:"Tap Add",              desc:'Tap "Add" in the top-right corner. The Bible app icon will appear on your home screen!', icon:"✓ Add" },
-    ]
-  };
-
-  let currentPlatform = 'android';
-
-  function renderInstallSteps(platform) {
-    const steps = INSTALL_STEPS[platform];
-    document.getElementById('installSteps').innerHTML = steps.map(s => `
-      <div class="install-step">
-        <div class="step-num">${s.num}</div>
-        <div class="step-content">
-          <strong>${s.title}</strong>
-          <span>${s.desc}</span><br>
-          <span class="step-icon">${s.icon}</span>
-        </div>
-      </div>
-    `).join('');
-  }
-
-  function switchPlatform(platform) {
-    currentPlatform = platform;
-    document.getElementById('tabAndroid').classList.toggle('active', platform==='android');
-    document.getElementById('tabIos').classList.toggle('active', platform==='ios');
-    renderInstallSteps(platform);
-  }
-
-  function checkInstallModal() {
-    if (localStorage.getItem('install-shown')) return;
-    if (window.matchMedia('(display-mode: standalone)').matches) return;
-    const isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
-    currentPlatform = isIos ? 'ios' : 'android';
-    setTimeout(() => {
-      switchPlatform(currentPlatform);
-      document.getElementById('installModal').classList.add('show');
-    }, 4000);
-  }
-
-  function closeInstallModal() {
-    document.getElementById('installModal').classList.remove('show');
-    localStorage.setItem('install-shown', 'true');
-  }
-  function dismissInstallModal() {
-    document.getElementById('installModal').classList.remove('show');
-  }
-
-  window.addEventListener('load', function() {
-    const im = document.getElementById('installModal');
-    if (im) im.addEventListener('click', function(e) {
-      if (e.target === this) closeInstallModal();
-    });
-  });
-
-
   // ── App URL ──────────────────────────────────────────────────
   const APP_URL = 'https://edwin-aws.github.io/pwa_biblesummaries/';
   const APP_CREDIT = 'via @MateoThePreacher\n' + APP_URL;
@@ -2097,7 +2175,7 @@
     document.addEventListener('mousedown', (e) => {
       if (e.target.id === 'highlightFab') return;
       const sel = window.getSelection();
-      if (!sel || sel.isCollapsed) fab.classList.remove('show');
+      if (!sel || sel.isCollapsed) document.getElementById('highlightFab')?.classList.remove('show');
     });
   }
 
@@ -2689,7 +2767,7 @@ ${APP_CREDIT}`;
 
   // ── Font size control ─────────────────────────────────────────
   const FONT_STORAGE_KEY = 'bible-font-size';
-  const FONT_MIN = 12, FONT_MAX = 24, FONT_DEFAULT = 15;
+  const FONT_MIN = 12, FONT_MAX = 24, FONT_DEFAULT = 16;
 
   function applyFontSize(size) {
     size = Math.min(FONT_MAX, Math.max(FONT_MIN, parseInt(size)));
@@ -2705,14 +2783,16 @@ ${APP_CREDIT}`;
       styleEl.id = 'fontSizeStyle';
       document.head.appendChild(styleEl);
     }
-    styleEl.textContent = targets.map(t => `${t}{font-size:${size}px!important;}`).join('');
+    styleEl.textContent = targets.map(t => `${t}{font-size:${size}pt!important;}`).join('');
     // Update controls
-    const slider = document.getElementById('fontSlider');
+    const slider = document.getElementById('appearanceFontSlider') || document.getElementById('fontSlider');
     const label  = document.getElementById('fontSizeLabel');
     const preview = document.getElementById('fontPreviewText');
     if (slider) slider.value = size;
-    if (label)  label.textContent = size + 'px';
-    if (preview) preview.style.fontSize = size + 'px';
+    if (label)  label.textContent = size + 'pt';
+    const liveLabel = document.getElementById('livePreviewLabel');
+    if (liveLabel) liveLabel.textContent = `Live Preview - ${size <= 14 ? 'Small' : size <= 17 ? 'Medium' : size <= 20 ? 'Large' : 'Extra Large'} • ${size}pt`;
+    if (preview) preview.style.fontSize = size + 'pt';
     // Update preset active state
     document.querySelectorAll('.font-preset').forEach(btn => {
       btn.classList.toggle('active', parseInt(btn.getAttribute('onclick').match(/\d+/)[0]) === size);
@@ -2740,6 +2820,65 @@ ${APP_CREDIT}`;
   if (savedFont) applyFontSize(savedFont);
 
 
+
+  // ── UI upgrade helpers (presentation only) ────────────────────
+  function toggleBookBrowser() {
+    refreshSearchScope();
+    const menu = document.getElementById('dropdownMenu');
+    const overlay = document.getElementById('menuOverlay');
+    const opening = !menu.classList.contains('open');
+    menu.classList.toggle('open', opening);
+    overlay.classList.toggle('active', opening);
+  }
+  function goHome() {
+    closeMenu();
+    showHome();
+  }
+
+  function showHome() {
+    const book = localStorage.getItem('last-book');
+    const chapter = localStorage.getItem('last-chapter');
+    document.getElementById('homeContinue').firstChild.textContent = book && chapter ? 'Continue reading' : 'Start reading';
+    document.getElementById('homeContinueLabel').textContent = book && chapter ? `${book} ${chapter}` : 'Choose a book';
+    document.body.classList.add('on-home');
+  }
+
+  function homeContinueReading() {
+    if (!localStorage.getItem('last-chapter')) return toggleBookBrowser();
+    document.body.classList.remove('on-home');
+    if (currentChapter) setView(localStorage.getItem('last-view') || 'summary');
+    else continueReading();
+  }
+  function setReadingFont(value) {
+    const family = value === 'Serif' ? "'Lora', Georgia, serif" : "Inter, Arial, sans-serif";
+    document.documentElement.style.setProperty('--reading-font', family);
+    const targets = document.querySelectorAll('#summaryContent, #summaryContent p, #summaryContent li, .verse, .verse-text, .cq-text, .cq-reply .cq-text, .font-size-preview p');
+    targets.forEach(el => el.style.fontFamily = family);
+    localStorage.setItem('bible-reading-font', value);
+  }
+  function setLineSpacing(value) {
+    const spacing = Math.max(1.3, Math.min(2.2, parseFloat(value) || 1.7));
+    document.documentElement.style.setProperty('--reading-line-height', spacing);
+    ['#summaryContent', '#summaryContent p', '#summaryContent li', '.verse', '.verse-text'].forEach(sel => {
+      document.querySelectorAll(sel).forEach(el => el.style.lineHeight = spacing);
+    });
+    localStorage.setItem('bible-line-spacing', String(spacing));
+  }
+  window.addEventListener('load', () => {
+    const family = localStorage.getItem('bible-reading-font') || 'Inter';
+    const spacing = localStorage.getItem('bible-line-spacing') || '1.7';
+    const familySelect = document.getElementById('fontFamilySelect');
+    const spacingSelect = document.getElementById('lineSpacingSelect');
+    if (familySelect) familySelect.value = family;
+    if (spacingSelect) spacingSelect.value = spacing;
+    setReadingFont(family);
+    setLineSpacing(spacing);
+    const size = parseInt(localStorage.getItem(FONT_STORAGE_KEY) || '16', 10);
+    applyFontSize(size);
+    const version = document.getElementById('versionSelect');
+    const pill = document.getElementById('versionPillLabel');
+    if (version && pill) { pill.textContent = version.value.toUpperCase(); version.addEventListener('change', () => pill.textContent = version.value.toUpperCase()); }
+  });
 
   // ── Settings menu ─────────────────────────────────────────────
   function toggleSettingsMenu() {
@@ -2864,41 +3003,33 @@ ${APP_CREDIT}`;
   logEvent('page_view', { page: 'home' });
 
 
+  // Clear legacy reading-plan flags left by older builds.
+  ['cad' + '-shown', 'chapter' + '-day', 'daily' + '-chapter'].forEach(key => localStorage.removeItem(key));
   showBooks('old');
+  // Keep the version selector in the top bar for quick access.
+  const versionControl = document.querySelector('.controls');
+  const headerMain = document.querySelector('.header-main');
+  if (versionControl && headerMain) { versionControl.style.margin = '0'; versionControl.style.display = 'flex'; versionControl.style.alignItems = 'center'; headerMain.appendChild(versionControl); }
+  const versionSelect = document.getElementById('versionSelect');
   initWelcomeCard();
+  // Returning readers resume their last chapter and tab; new readers see Home.
+  const lastBook = localStorage.getItem('last-book');
+  const lastChapter = parseInt(localStorage.getItem('last-chapter'), 10);
+  const lastView = localStorage.getItem('last-view') || 'summary';
+  if (lastChapter && (bibleStructure.old[lastBook] || bibleStructure.new[lastBook])) {
+    selectChapter(lastBook, lastChapter);
+    setView(lastView);
+  } else {
+    showHome();
+  }
   attachSwipeNav(document.getElementById('leftPanel'));
   attachSwipeNav(document.getElementById('rightPanel'));
   initSummaryHighlighting();
   window.addEventListener('load', () => {
     setTimeout(checkForUpdates, 2000);
     setTimeout(checkForNewSummaries, 2500);
-    checkInstallModal();
   });
 </script>
-
-<!-- Install tutorial modal -->
-<div class="install-overlay" id="installModal">
-  <div class="install-modal">
-    <div class="install-header">
-      <span class="big-icon">📖</span>
-      <h2>Install for Offline Reading</h2>
-      <p>Add this app to your home screen for instant access<br>and full offline Bible reading — no internet needed!</p>
-    </div>
-    <div class="platform-tabs">
-      <button class="platform-tab active" id="tabAndroid" onclick="switchPlatform('android')">🤖 Android</button>
-      <button class="platform-tab"        id="tabIos"     onclick="switchPlatform('ios')">🍎 iPhone</button>
-    </div>
-    <div class="install-steps" id="installSteps"></div>
-    <div class="offline-note">
-      <strong>✅ What works offline after installing:</strong>
-      All Bible summaries by Mateo · Full Bible text (KJV, ASV, WEB) · Dark mode · Navigation
-    </div>
-    <div class="install-footer">
-      <button class="install-cta" onclick="closeInstallModal()">Got it — let's go! 🙏</button>
-      <button class="install-skip" onclick="dismissInstallModal()">Maybe later</button>
-    </div>
-  </div>
-</div>
 
 
 <!-- Verse action popup -->
@@ -2975,12 +3106,12 @@ ${APP_CREDIT}`;
     <div class="font-ctrl-title">🔤 Text Size</div>
     <div class="font-size-row">
       <button class="font-size-btn" onclick="adjustFont(-1)">A−</button>
-      <input class="font-size-slider" type="range" id="fontSlider" min="12" max="24" step="1" value="15" oninput="setFontSize(this.value)">
+      <input class="font-size-slider" type="range" id="legacyFontSlider" min="12" max="24" step="1" value="15" oninput="setFontSize(this.value)">
       <button class="font-size-btn" onclick="adjustFont(1)">A+</button>
     </div>
-    <div class="font-size-label" id="fontSizeLabel">15px</div>
+    <div class="font-size-label" id="legacyFontSizeLabel">15px</div>
     <div class="font-size-preview">
-      <p id="fontPreviewText">In the beginning God created the heaven and the earth. And the earth was without form, and void; and darkness was upon the face of the deep.</p>
+      <p id="legacyFontPreviewText">Thy word is a lamp unto my feet, and a light unto my path.</p>
     </div>
     <div class="font-presets">
       <button class="font-preset" onclick="setFontSize(13)">Small</button>
@@ -2992,5 +3123,11 @@ ${APP_CREDIT}`;
   </div>
 </div>
 
+<nav class="bottom-navigation" aria-label="Main views">
+  <button id="bottomMenu" class="bottom-nav-item" onclick="toggleMenu()"><span>☰</span><small>Menu</small></button>
+  <button id="bottomSummary" class="bottom-nav-item active" onclick="setView('summary')"><span>▤</span><small>Summary</small></button>
+  <button id="bottomSplit" class="bottom-nav-item" onclick="setView('split')"><span>◧</span><small>Split</small></button>
+  <button id="bottomScripture" class="bottom-nav-item" onclick="setView('scripture')"><span>📖</span><small>Scripture</small></button>
+</nav>
 </body>
 </html>

@@ -81,6 +81,42 @@ Judges 1 recounts the early military campaigns of the Israelites after the death
 ---
 
 
+## Judges 2
+
+
+### Summary
+
+Judges 2 highlights the spiritual cycle of Israel after Joshua’s death. An angel of the Lord rebukes the Israelites for failing to fully obey God, reminding them of the covenant and warning of the consequences of disobedience. Despite God’s past faithfulness, the people quickly turn away, serving the Baals and foreign gods, which provokes God’s anger. As a result, He allows their enemies to oppress them. The chapter introduces the pattern that defines the Book of Judges: Israel sins, faces oppression, cries out to God, and He raises a deliverer (judge) to rescue them. This cycle repeats throughout the period. Verse 19 shows that not only was it a cycle, it also was a downward spiral.
+
+
+### Key Lessons
+
+
+1. Partial obedience and compromise with sin lead to inevitable consequences.
+
+2. God’s faithfulness is consistent, but His blessing depends on our obedience.
+
+3. Leadership is crucial; without godly leadership, people easily drift into disobedience.
+
+4. God provides deliverance when we repent and call on Him sincerely.
+
+
+**Life Application**
+
+#️⃣ We must examine our lives and communities for areas where we’ve compromised with sin or worldly influences.
+
+#️⃣ True spiritual health requires complete obedience and a heart devoted to God.
+
+#️⃣ Like the Israelites, we may face the consequences of our choices, but God is always ready to raise “judges” — mentors, pastors, or circumstances — to guide and deliver us when we turn to Him in repentance.
+
+
+> 🙏 **Prayer:** Lord, forgive me for the times I have compromised with sin and turned from You. Help me to walk in full obedience, and raise up godly guidance in my life when I stumble. Teach me to respond to Your correction with humility and faith, trusting in Your deliverance. Amen.
+
+
+
+---
+
+
 ## Judges 3
 
 
