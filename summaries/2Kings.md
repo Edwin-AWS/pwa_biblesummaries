@@ -30,13 +30,13 @@ Elijah was a type John the Baptist **(Matthew 11:14; 17:10-12; Luke 1:17),** he 
 - NB: A true Christian to be wholesome, should embrace all these tenets from both Elijah and Elisha i.e. (Law, judgement, repentance, grace, life and hope).
 
 
-### Prayer
-As we delve into the second book of kings, continue to speak to us in a way we will understand you, Amen.
+> 🙏 **Prayer:** As we delve into the second book of kings, continue to speak to us in a way we will understand you, Amen.
 
 ## 2 Kings 1 — The death of Ahaziah king of Israel
 
-*The death of Ahaziah king of Israel*
+### Summary
 
+The death of Ahaziah king of Israel.
 
 ### Key Lessons
 
@@ -64,52 +64,52 @@ Even after Elijah confirms the king's sin and punishment, Ahaziah does not repen
 - _"Through spiritualism many of the sick, the bereaved, the curious, are communicating with evil spirits. All who venture to do this are on dangerous ground. The word of truth declares how God regards them. In ancient times He pronounced a stern judgment on a king who had sent for counsel to a heathen oracle;... Now therefore thus saith the Lord, Thou shalt not come down from that bed on which thou art gone up, but shalt surely die. _ *(Ellen G. White: Acts of the Apostles 290)*
 
 
-### Prayer
-To our Father in heaven, may we not forsake you in preference for other gods, Amen.
+> 🙏 **Prayer:** To our Father in heaven, may we not forsake you in preference for other gods, Amen.
 
 
 ## 2 Kings 2 — Elijah is taken to heaven
 
-*Elijah is taken to heaven*
+### Summary
 
+Elijah is taken to heaven.
 
 ### Key Lessons
 
-- 1 . Commitment Pays*
+**1. Commitment Pays**
 Elijah repeatedly asked Elisha to remain behind as he proceeded but Elisha persistently stuck to him.
 - By so doing Elisha showed commitment to the call he had received to replace Elijah.
 We need to be true to our calling and to duty.
-** "In his early labor of guiding the plow, Elisha had learned not to fail or to become discouraged; and now that he had set his hand to the plow in another line of duty, he would not be diverted from his purpose. As often as the invitation to turn back was given, his answer was, As the Lord liveth, and as thy soul liveth, I will not leave thee.*
+_"In his early labor of guiding the plow, Elisha had learned not to fail or to become discouraged; and now that he had set his hand to the plow in another line of duty, he would not be diverted from his purpose. As often as the invitation to turn back was given, his answer was, As the Lord liveth, and as thy soul liveth, I will not leave thee."_
 
-- 2 . Requesting for a double portion*
+**2. Requesting for a double portion**
 Having shown his diligence and commitment to the work, Elijah asks Elisha to request what he would need, and he pleaded for a double portion of Elijah's spirit.
 - Knowing the kind of calling and responsibility before him, Elisha needed God's guidance in full measure.
 - To all those who humbly and earnestly ask God, He will not withhold his blessing and gift of the Holy Spirit on them.
 
-- 3 . The importance of mentorship.*
+**3. The importance of mentorship.**
 God instructed Elijah to mentor Elisha, and after Elijah was gone, the work did not halt but marched on.
 - We are to coach those we lead to take over from us. Let not the work perish with a few people but let the responsibilities be shared with others all around.
 
-- 4 . Elijah is translated to heaven*
+**4. Elijah is translated to heaven**
 Elijah was separated from Elisha by a chariot and horses of fire and taken to heaven by a whirlwind.
 - Elijah's experience instills us with hope of the Second Coming of Christ when all the saints will beat the force of gravity and meet the Lord in the air.
-** "Elijah was a type of the saints who will be living on the earth at the time of the second advent of Christ and who will be changed, in a moment, in the twinkling of an eye, at the last trump, without tasting of death."*
+_"Elijah was a type of the saints who will be living on the earth at the time of the second advent of Christ and who will be changed, in a moment, in the twinkling of an eye, at the last trump, without tasting of death."_
 
-- 5 . Danger of mocking God's servants*
+**5. Danger of mocking God's servants**
 The unscrupulous children mocked Elisha and called him names and taunting him to also go up to heaven and follow Elijah.
 - His curse led to their demise with bears.
 - We are to teach our children to be respectful to Elders and to leaders lest a curse rests upon them.
 - Adults are not exempt from the the deference due to leaders
 
 
-### Prayer
-In the name of the Father, Son and Holy Spirit, may Elijah's experience be ours when you come to take us home. Amen.
+> 🙏 **Prayer:** In the name of the Father, Son and Holy Spirit, may Elijah's experience be ours when you come to take us home. Amen.
 
 
 ## 2 Kings 3 — Moab rebels against Israel and is defeated by a joint army.
 
-*Moab rebels against Israel and is defeated by a joint army.*
+### Summary
 
+Moab rebels against Israel and is defeated by a joint army.
 
 ### Key Lessons
 
@@ -138,14 +138,14 @@ God worked out a miracle and the confederate kings defeated the Moabites.
 - If we could only grab such opportunities to make right with God and men.
 
 
-### Prayer
-Why should we fight for we are brethren, grant it to us Lord that we live peacebly. Amen.
+> 🙏 **Prayer:** Why should we fight for we are brethren, grant it to us Lord that we live peacebly. Amen.
 
 
 ## 2 Kings 4 — The Miracle of the widow's oil, the Shunammite's son, the pot of stew and the feeding of the one hundred.
 
-*The Miracle of the widow's oil, the Shunammite's son, the pot of stew and the feeding of the one hundred.*
+### Summary
 
+The Miracle of the widow's oil, the Shunammite's son, the pot of stew and the feeding of the one hundred.
 
 ### Key Lessons
 
@@ -180,30 +180,30 @@ A deeper meaning lay under all these miracles.
 - The famine that plagued the land proved Baal useless.
 
 
-### Prayer
-Our Father in heaven, thank you for your providences and sustenance. Amen.
+> 🙏 **Prayer:** Our Father in heaven, thank you for your providences and sustenance. Amen.
 
 
 ## 2 Kings 5 — Naaman is healed of leprosy but Gehazi is stricken of them.
 
-*Naaman is healed of leprosy but Gehazi is stricken of them.*
+### Summary
 
+Naaman is healed of leprosy but Gehazi is stricken of them.
 
 ### Key Lessons
-- 1 . Faith knows no bounds*
+**1. Faith knows no bounds**
 A young girl's faith in God replicated in the Syrian commander and king and Naaman went to seek for help in Israel.
 The young girl did not see in her master's sickness a way of getting even.
 In fact, it had been her master who had led the Syrian conquest that had brought her into slavery, but that did not deter her from showing sympathy and pity to her captor.
 - What a lesson to us all on forgiveness and loving those who hate and trouble us.
-** "The conduct of the captive maid, the way that she bore herself in that heathen home, is a strong witness to the power of early home training. There is no higher trust than that committed to fathers and mothers in the care and training of their children. Parents have to do with the very foundations of habit and character. By their example and teaching the future of their children is largely decided."*
+_"The conduct of the captive maid, the way that she bore herself in that heathen home, is a strong witness to the power of early home training. There is no higher trust than that committed to fathers and mothers in the care and training of their children. Parents have to do with the very foundations of habit and character. By their example and teaching the future of their children is largely decided."_
 
-- 2 . Be mindful of your worldview*
+**2. Be mindful of your worldview**
 The Israelite king interpreted Naaman's visit and the king's request to make his commander whole using political lenses.
 By so doing he perceived that this was a trap meant to ignite a war between Israel and Syria.
 - Nevertheless, Elisha requested the king to him, since this was a great opportunity to introduce the true God of heaven to the unbelieving echelons of Syria.
 - The way we view matters can hinder progress if we do not look at them in a wholesome manner.
 
-- 3 . The need of faith and humility*
+**3. The need of faith and humility**
 As a great man, Naaman expected to be treated with the deference due to him.
 What great disappointment was his when Elisha only sent out his servant instructing him to go dip himself 7 times in the Jordan river
 - His faith and ego were severely tested, and he angrily rehearsed how he had thought he would be treated.
@@ -211,7 +211,7 @@ What great disappointment was his when Elisha only sent out his servant instruct
 - With the counsel from his own servants, Naaman reluctantly obeyed and was made whole.
 - We are to follow God's biddings for they are his enabling acts.
 
-- 4 . Naaman's conversion*
+**4. Naaman's conversion**
 Naaman returned to Elisha announcing his conversion to the Israelite God, and renounced the worship of Syrian false gods.
 He requested to carry 2 mule loads of soil from Israel most likely because
 a. Even if he had believed in the true God, as a new convert he still had the ancient belief that God would be restricted to His land and people, hence he wanted to carry that soil and be able to worship that God in his land. (Light is progressive and God pardons us in our times of ignorance, for He is a universal God hence even the successes in war made by Naaman had been credited to God (vs 1) who owns the whole everything).
@@ -221,20 +221,20 @@ Naaman excused himself whenever he would escort the king into the temples of the
 - Hence changing the vowels to Rimmon alters the meaning to pomegranate, that is, the thunderer is reduced to a pomegranate.
 - It could be assumed that by this Naaman was renouncing his former faith in false gods and religion.
 
-- 5 . The penalty of greed and falsehood*
+**5. The penalty of greed and falsehood**
 Gehazi secretly pursued Naaman and requested the gifts that had been refused by Elisha, pretending as if he had been sent by the man of God.
 Having achieved his goal,upon his return he received a curse from Elisha and received Naaman leprosy.
 - What an irony, a non believer came and got healed and was converted to the God of Israel, yet a servant of Elisha the man of God, coverted and lied (fell for the false Syrian worship) and received the leprosy.
 - The curse that physically plagued Gehazi, symbolically plagued the nation of Israel too. In that Naaman the Syrian renounced his worship of Baal, yet Israel attached herself to Baalism and thus received a curse of 'leprosy" on her, ie. (Israel's judgement and destruction).
 
 
-### Prayer
-We would be healed of our leprosy of sin and we shall be clean from all our filth, dear Lord, amen.
+> 🙏 **Prayer:** We would be healed of our leprosy of sin and we shall be clean from all our filth, dear Lord, amen.
 
 ## 2 Kings 6 — The axe head floats, the Syrians blinded and captured and Samaria is besieged.
 
-*The axe head floats, the Syrians blinded and captured and Samaria is besieged.*
+### Summary
 
+The axe head floats, the Syrians blinded and captured and Samaria is besieged.
 
 ### Key Lessons
 
@@ -259,13 +259,13 @@ Instead of realizing and acknowledging their sin, the king like his Father accus
 - Many tend to shift blame on others
 
 
-### Prayer
-Our dear heavenly Father, teach us to acknowledge our sins and repent, Amen.
+> 🙏 **Prayer:** Our dear heavenly Father, teach us to acknowledge our sins and repent, Amen.
 
 ## 2 Kings 7 — The 4 lepers find food and wealth in the Syrian camp
 
-*The 4 lepers find food and wealth in the Syrian camp*
+### Summary
 
+The 4 lepers find food and wealth in the Syrian camp.
 
 ### Key Lessons
 
@@ -291,13 +291,13 @@ The lepers could have become selfish and kept amassing wealth and food, but they
 - We have no excuse if we confine to ourself the spiritual and physical nourishment meant for this sick and dying world.
 
 
-### Prayer
-Send us a revival Lord, and heal our thirsty and impoverished hearts, in Jesus' name, Amen.
+> 🙏 **Prayer:** Send us a revival Lord, and heal our thirsty and impoverished hearts, in Jesus' name, Amen.
 
 ## 2 Kings 8 — The Shunammite woman's land is restored to her.
 
-*The Shunammite woman's land is restored to her.*
+### Summary
 
+The Shunammite woman's land is restored to her.
 
 ### Key Lessons
 
@@ -326,30 +326,30 @@ Jehoram son of Jehoshaphat died and was succeeded by Ahaziah his son, who likewi
 - We forfeit God's protection when we digress into wicked paths.
 
 
-### Prayer
-Dear heavenly Father, stay our feet from wandering to the false and foreign gods, but to worship you alone, amen.
+> 🙏 **Prayer:** Dear heavenly Father, stay our feet from wandering to the false and foreign gods, but to worship you alone, amen.
 
 
 ## 2 Kings 9 — Jehu anointed king and he destroys the house of Ahab.
 
-*Jehu anointed king and he destroys the house of Ahab.*
+### Summary
 
+Jehu anointed king and he destroys the house of Ahab.
 
 ### Key Lessons
-- 1 . The Anointing of Jehu*
+**1. The Anointing of Jehu**
 Elisha sent one of the sons of the prophet to go and secretly anoint Jehu the Israelite commander who was still at Ramoth Gilead with the army guarding it against Hazael, suggesting that after the departure of their wounded king Joram, the army managed to secure victory against the Syrians.
 Jehu having been anointed did not wait for instructions from the Lord apart from the ones he was told by the son of the prophet that he was supposed to destroy the house of Ahab.
 - Straight away, he headed to Jezreel where he killed Joram the king and son of Ahab and threw him in the field of Naboth just as the Word of the Lord had been spoken by Elisha.
 - No matter justice seems to tarry, but it will surely come.
 
-- 2 . Effects of being an accomplice*
+**2. Effects of being an accomplice**
 Ahaziah king of Judah had likewise left the battlefield and followed to check on Joram.
 When Jehu arrived he pursued him and killed him, but allowed his body to be taken for burial in Jerusalem.
 - Ahaziah the son of Jehoshaphat had done evil being influenced by his mother Athaliah the daughter of Jezebel (like mother like daughter)
 - Jehoshaphat though a good leader had this problem of joining hands with the Northern kingdom and always got rebuked for it.
 - His son followed that trend and he paid for it with his life.
 
-- 3 . The death of Jezebel*
+**3. The death of Jezebel**
 Having heard of the death of her son and grandson, adorned herself to meet her enemy.
 As Jehu arrived, she sarcastically addressed him as Zimri, that commander who had murdered his king and his household and reigned in his stead but only for 7 days.
 - Hence she was warning him that his rule would be short lived for killing his master's house.
@@ -358,13 +358,13 @@ As Jehu arrived, she sarcastically addressed him as Zimri, that commander who ha
 - She was thrown down and her blood splattered the walls and horses, and Jehu finished her off by trampling her with horses and his chariots and she was eaten of dogs as the Word of the Lord had foretold.
 
 
-### Prayer
-Our heavenly Father, may you teach us to walk in your statutes and to follow thee only, amen.
+> 🙏 **Prayer:** Our heavenly Father, may you teach us to walk in your statutes and to follow thee only, amen.
 
 ## 2 Kings 10 — Jehu utterly destroyed the house of Ahab
 
-*Jehu utterly destroyed the house of Ahab*
+### Summary
 
+Jehu utterly destroyed the house of Ahab.
 
 ### Key Lessons
 
@@ -386,13 +386,13 @@ Surprisingly after destroying all the idolaters, and all the graven images, Jehu
 - _*"Jehu Religion Unsafe* -- Men are slow to learn the lesson that the spirit manifested by Jehu will never bind hearts together. It is not safe for us to bind our interests with a Jehu religion; for this will result in bringing sadness of heart upon God's true workers. God has not given to any of His servants the work of punishing those who will not heed His warnings and reproofs. When the Holy Spirit is abiding in the heart, it will lead the human agent to see his own defects of character, to pity the weakness of others, to forgive as he wishes to be forgiven. He will be pitiful, courteous, Christlike"_ *(Ellen G. White: Review and Herald, April 10, 1900; SDA Bible Commentary Volume 2, 1038.2)*
 
 
-### Prayer
-Our Father in heaven, remind us not to follow the bad examples of those who came before us, but that we repent with all our hearts, Amen.
+> 🙏 **Prayer:** Our Father in heaven, remind us not to follow the bad examples of those who came before us, but that we repent with all our hearts, Amen.
 
 ## 2 Kings 11 — Athaliah murders the royalty. Joash is hidden and later becomes king. Athaliah is killed.
 
-*Athaliah murders the royalty. Joash is hidden and later becomes king. Athaliah is killed.*
+### Summary
 
+Athaliah murders the royalty. Joash is hidden and later becomes king. Athaliah is killed.
 
 ### Key Lessons
 
@@ -414,13 +414,13 @@ At a very tender age, Joash was crowned king and Athaliah was killed and all her
 - There's need of revival and reformation
 
 
-### Prayer
-To our heavenly Father, may that revival begin with me. Amen.
+> 🙏 **Prayer:** To our heavenly Father, may that revival begin with me. Amen.
 
 ## 2 Kings 12 — Joash reigns in Jerusalem
 
-*Joash reigns in Jerusalem*
+### Summary
 
+Joash reigns in Jerusalem.
 
 ### Key Lessons
 
@@ -465,13 +465,13 @@ Hazael defeated and wounded Joash **(2 Chronicles 24: 24, 25).**
 - Our sins will always find us out.
 
 
-### Prayer
-Teach us to be grateful and not to repay good with evil, dear Lord, amen.
+> 🙏 **Prayer:** Teach us to be grateful and not to repay good with evil, dear Lord, amen.
 
 ## 2 Kings 13 — Jehoahaz's reign over Israel and his successors. The death of Elisha.
 
-*Jehoahaz's reign over Israel and his successors. The death of Elisha.*
+### Summary
 
+Jehoahaz's reign over Israel and his successors. The death of Elisha.
 
 ### Key Lessons
 
@@ -496,13 +496,13 @@ Joash king of Israel went to Elisha before he died and was instructed to strike 
 - _"In proportion to the enthusiasm and perseverance with which the work is carried forward will be the success given. God can work miracles for His people only as they act their part with untiring energy. He calls for men of devotion to His work, men of moral courage, with ardent love for souls, and with a zeal that never flags. Such workers will find no task too arduous, no prospect too hopeless; they will labor on, undaunted, until apparent defeat is turned into glorious victory."_ *(Ellen G. White: Prophets and Kings 263)*
 
 
-### Prayer
-Like Elisha of old, may we put our hands on the plough till we breathe our last breath, Amen.
+> 🙏 **Prayer:** Like Elisha of old, may we put our hands on the plough till we breathe our last breath, Amen.
 
 ## 2 Kings 14 — The reign of Amaziah king of Judah and his contemporaries
 
-*The reign of Amaziah king of Judah and his contemporaries*
+### Summary
 
+The reign of Amaziah king of Judah and his contemporaries.
 
 ### Key Lessons
 
@@ -543,13 +543,13 @@ In Israel, Jeroboam II succeeded his father on the throne, and like his namesake
 - In our families may we break the chain of wickedness and be remembered for walking perfectly for God.
 
 
-### Prayer
-May I be the change you want Dear Lord, Amen.
+> 🙏 **Prayer:** May I be the change you want Dear Lord, Amen.
 
 ## 2 Kings 15 — Successive rulers of Judah and Israel reign over the 2 nations.
 
-*Successive rulers of Judah and Israel reign over the 2 nations.*
+### Summary
 
+Successive rulers of Judah and Israel reign over the 2 nations.
 
 ### Key Lessons
 
@@ -576,14 +576,14 @@ A series of evil kings is lined up in Israel, one after another, with some assas
 - May God make a difference in us.
 
 
-### Prayer
-When you have granted us success, keep us humble dear God, amen.
+> 🙏 **Prayer:** When you have granted us success, keep us humble dear God, amen.
 
 
 ## 2 Kings 16 — Ahaz's wicked reign in Judah
 
-*Ahaz's wicked reign in Judah*
+### Summary
 
+Ahaz's wicked reign in Judah.
 
 ### Key Lessons
 
@@ -607,14 +607,14 @@ Ahaz seemed to sink deeper and deeper into sin and idolatry by the passage of ti
 - Such practices had caused Uzziah his grandfather to be stricken with leprosy by God, but nonetheless, Ahaz persisted in the very same sins.
 
 
-### Prayer
-Our Father in heaven, may we not stoop lower and lower into sin without restraint. May we come back to the fold, Amen.
+> 🙏 **Prayer:** Our Father in heaven, may we not stoop lower and lower into sin without restraint. May we come back to the fold, Amen.
 
 
 ## 2 Kings 17 — The exile of Northern Israel by Assyria
 
-*The exile of Northern Israel by Assyria*
+### Summary
 
+The exile of Northern Israel by Assyria.
 
 ### Key Lessons
 
@@ -641,13 +641,13 @@ The new comers walked in the sins and worship styles of their country of origin.
 - Hence all feared God yet proceeded to worship their foreign gods.
 
 
-### Prayer
-Stay our feet from the way of perdition gracious Redeemer and Savior, Amen.
+> 🙏 **Prayer:** Stay our feet from the way of perdition gracious Redeemer and Savior, Amen.
 
 ## 2 Kings 18 — The righteous reign of Hezekiah and the Assyrian siege.
 
-*The righteous reign of Hezekiah and the Assyrian siege.*
+### Summary
 
+The righteous reign of Hezekiah and the Assyrian siege.
 
 ### Key Lessons
 
@@ -682,13 +682,13 @@ The Assyrian king used both fact and fiction, threats and allurements, persuasiv
 - When the tempter assails us, let's run to the Lord for cover.
 
 
-### Prayer
-We bow before thy throne of mercy our great Jehovah and humbly request you to take over and take complete charge of our lives, and protect us from the marauding enemies all around us, amen.
+> 🙏 **Prayer:** We bow before thy throne of mercy our great Jehovah and humbly request you to take over and take complete charge of our lives, and protect us from the marauding enemies all around us, amen.
 
 ## 2 Kings 19 — Judah is delivered from Sennacherib's Assyria by the hand of God.
 
-*Judah is delivered from Sennacherib's Assyria by the hand of God.*
+### Summary
 
+Judah is delivered from Sennacherib's Assyria by the hand of God.
 
 ### Key Lessons
 
@@ -721,13 +721,13 @@ In a dramatic turn of events, Sennacherib's 185 000 troops are found dead in the
 - Pride goes before a fall.
 
 
-### Prayer
-Our Father God in heaven, our faith looks up to Thee oh Lamb of Calvary, Amen.
+> 🙏 **Prayer:** Our Father God in heaven, our faith looks up to Thee oh Lamb of Calvary, Amen.
 
 ## 2 Kings 20 — Hezekiah cured from his illness, overtaken by pride and fails to exalt God.
 
-*Hezekiah cured from his illness, overtaken by pride and fails to exalt God.*
+### Summary
 
+Hezekiah cured from his illness, overtaken by pride and fails to exalt God.
 
 ### Key Lessons
 
@@ -762,14 +762,14 @@ Personal decisions today can shape the destiny of future generations. Humility b
 Divine grace should produce gratitude and obedience - not complacency.
 
 
-### Prayer
-Our Father in heaven, give us power to accept Your will in our lives. Amen.
+> 🙏 **Prayer:** Our Father in heaven, give us power to accept Your will in our lives. Amen.
 
 
 ## 2 Kings 21 — The evil reign of Manasseh and Amon and their deaths.
 
-*The evil reign of Manasseh and Amon and their deaths.*
+### Summary
 
+The evil reign of Manasseh and Amon and their deaths.
 
 ### Key Lessons
 
@@ -797,44 +797,44 @@ His reign was short lived and after 2 years on the throne, he was assassinated b
 - God permits us to meet a violent end if we live such a licentious and scandalous life.
 
 
-### Prayer
-Forgive us dear heavenly Father for whenever we reversed all the gains of the kingdom attained by those who were before us, Amen.
+> 🙏 **Prayer:** Forgive us dear heavenly Father for whenever we reversed all the gains of the kingdom attained by those who were before us, Amen.
 
 
 ## 2 Kings 22 — King Josiah's reforms
 
-*King Josiah's reforms*
+### Summary
 
+King Josiah's reforms.
 
 ### Key Lessons
-- 1 . Josiah's Goodness*
+**1. Josiah's Goodness**
 Josiah brings some fresh air to the soul, after such wickedness from his predecessors.
 - Josiah is noted to have walked in the paths of righteousness.
 - He did not follow the reckless ways of his father.
 - The fact that some children of righteous parents can walk in wretchedness and yet those from base parents can turn their hearts to God, is evidence enough that everyone has the power of choice to break off from the good or bad that surrounds them, no one will have an excuse. All will be answerable to the decisions they made.
 
-- 2 . Josiah's Reforms*
+**2. Josiah's Reforms**
 As the king ordered the renovations of the house of God from the vandalism it incurred from the previous wicked kings, the book of the law was discovered.
 - It is when the king and his subjects had ventured to follow the paths of truth that God allowed that the book of instructions be found of them to direct them in paths of righteousness.
 - Similarly it was when the children of Israel were on their way out of Egypt to the promised land that God gave them His Law at Sinai.
 - When we decide to walk with the Lord then and only then, will He enter into a covenant with us.
 
-- 3 . Josiah's Humility and Repentance*
+**3. Josiah's Humility and Repentance**
 Having heard the words of the book of the Law and the curses attached to apostasy, Josiah humbled himself and inquired of the Lord.
 - The king made no excuses but took full responsibility of the sins of Judah and sought the Lord with all his heart.
 - God always accepts those who come before Him with contrite hearts.
 - In as much as he delayed His judgements because of Josiah's reforms, He told them judgement was inevitable because His people were steeped in sin and would always fall back.
-** "13. Word of the Lord Still Binding.--[2 Kings 22:13 quoted.] Josiah did not say, "I knew nothing about this book. These are ancient precepts, and times have changed." He appointed men to investigate the matter, and these men went to Huldah, the prophetess."*
+_"13. Word of the Lord Still Binding.--[2 Kings 22:13 quoted.] Josiah did not say, "I knew nothing about this book. These are ancient precepts, and times have changed." He appointed men to investigate the matter, and these men went to Huldah, the prophetess."_
 *"In Josiah's day the Word of the Lord was as binding, and should have been as strictly enforced, as at the time it was spoken. And today it is as binding as it was then"*
 
 
-### Prayer
-Oh, that we may be subdued by the Holy Spirit and turn from our wicked ways, Amen
+> 🙏 **Prayer:** Oh, that we may be subdued by the Holy Spirit and turn from our wicked ways, Amen
 
 ## 2 Kings 23 — Josiah great reforms
 
-*Josiah great reforms*
+### Summary
 
+Josiah great reforms.
 
 ### Key Lessons
 
@@ -864,13 +864,13 @@ Josiah later on allowed himself to meddle in a warfare which had nothing to do w
 - We are not to go ahead of God and do that which we have not been instructed to do.
 
 
-### Prayer
-Our Father in heaven work in us to complete rid ourselves of any idolatry and to worship you only. Amen.
+> 🙏 **Prayer:** Our Father in heaven work in us to complete rid ourselves of any idolatry and to worship you only. Amen.
 
 ## 2 Kings 24 — Judah conquered
 
-*Judah conquered*
+### Summary
 
+Judah conquered.
 
 ### Key Lessons
 
@@ -897,13 +897,13 @@ Even with the clear consequences of transgressions, the kings that followed chos
 - _"The Lord's chosen people proved themselves untrustworthy. They showed themselves to be selfish, scheming, dishonorable. But among the children of Israel there were Christian patriots, who were as true as steel to principle, and upon these loyal men the Lord looked with great pleasure. These were men who would not be corrupted by selfishness, who would not mar the work of God by following erroneous methods and practices, men who would honor God at the loss of all things. They had to suffer with the guilty, but in the providence of God their captivity at Babylon was the means of bringing them to the front, and their example of untarnished integrity shines with heaven's luster"_ *(Ellen G. White: Review and Herald, May 2, 1899; SDA Bible Commentary Volume 2 1040.2)*
 
 
-### Prayer
-May we not be like most of the Jews who persisted in sin, Amen.
+> 🙏 **Prayer:** May we not be like most of the Jews who persisted in sin, Amen.
 
 ## 2 Kings 25 — Babylonian invasion and the destruction of Jerusalem and Solomon's Temple.
 
-*Babylonian invasion and the destruction of Jerusalem and Solomon's Temple.*
+### Summary
 
+Babylonian invasion and the destruction of Jerusalem and Solomon's Temple.
 
 ### Key Lessons
 
@@ -929,5 +929,4 @@ After 37 years in a Babylonian prison. With the ascension of Evil Merodach to th
 - _"(2 Chronicles 36:19; Jeremiah 39:8). Failure as Missionaries.--Why did the Lord permit Jerusalem to be destroyed by fire the first time? Why did He permit His people to be overcome by their enemies and carried into heathen lands?--It was because they had failed to be His missionaries, and had built walls of division between themselves and the people round them. The Lord scattered them, that the knowledge of His truth might be carried to the world. If they were loyal and true and submissive, God would bring them again into their own land" *(Ellen G. White: General Conference Bulletin, April 7, 1903; SDA Bible Commentary Volume 2, 1040.5)*
 
 
-### Prayer
-Thank you dear Lord for giving us hope during the darkest chapters of our lives, Amen.
+> 🙏 **Prayer:** Thank you dear Lord for giving us hope during the darkest chapters of our lives, Amen.

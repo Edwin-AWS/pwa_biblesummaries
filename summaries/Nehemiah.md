@@ -41,7 +41,7 @@ Dear Lord, please send the Holy Spirit to reveal to us all the lessons You want 
 ---
 
 
-## Nehemiah 1
+## Nehemiah 1 — Nehemiah's Prayer for Jerusalem
 
 ### Summary
 
@@ -99,7 +99,7 @@ Nehemiah receives news about the sorry condition of the former exiles who had re
 ---
 
 
-## Nehemiah 2
+## Nehemiah 2 — Nehemiah's Request to Rebuild
 
 ### Summary
 
@@ -163,7 +163,7 @@ While serving the king, Nehemiah's sadness is noticed by the king. He becomes ve
 ---
 
 
-## Nehemiah 3
+## Nehemiah 3 — The Builders of the Wall
 
 ### Summary
 
@@ -234,7 +234,7 @@ Nehemiah rebuilding Jerusalem's walls is a type of the remnant's work to "repair
 ---
 
 
-## Nehemiah 4
+## Nehemiah 4 — Opposition and Perseverance
 
 ### Summary
 
@@ -298,7 +298,7 @@ The chapter details the intense opposition faced while rebuilding Jerusalem's wa
 ---
 
 
-## Nehemiah 5
+## Nehemiah 5 — Nehemiah Confronts Injustice
 
 ### Summary
 
@@ -348,7 +348,7 @@ The chapter details an internal crisis among the Jewish brethren caused by explo
 ---
 
 
-## Nehemiah 6
+## Nehemiah 6 — The Wall Is Finished
 
 ### Summary
 
@@ -403,7 +403,7 @@ The chapter mirrors the final deception and pressure on God's remnant:
 ---
 
 
-## Nehemiah 7
+## Nehemiah 7 — The Census of the Returned Exiles
 
 ### Summary
 
@@ -465,7 +465,7 @@ The majority of the chapter is the census, listing the returning families, pries
 ---
 
 
-## Nehemiah 8
+## Nehemiah 8 — Ezra Reads the Law
 
 ### Summary
 
@@ -538,7 +538,7 @@ Before the Water Gate, the people gather "as one man" (v. 1), all who could hear
 ---
 
 
-## Nehemiah 9
+## Nehemiah 9 — A Prayer of Confession
 
 ### Summary
 
@@ -602,7 +602,7 @@ This chapter is the longest recorded prayer in the Bible. The people sorrowfully
 ---
 
 
-## Nehemiah 10
+## Nehemiah 10 — The Covenant Renewed
 
 ### Summary
 
@@ -671,7 +671,7 @@ The chapter ends with this vow.
 ---
 
 
-## Nehemiah 11
+## Nehemiah 11 — Repopulating Jerusalem
 
 ### Summary
 
@@ -732,7 +732,7 @@ After the confession of chapter 9 and the covenant renewal and commitment of cha
 ---
 
 
-## Nehemiah 12
+## Nehemiah 12 — Dedication of the Wall
 
 ### Summary
 
@@ -785,7 +785,7 @@ After confession, covenant renewal, and placement, the people now dedicate the r
 ---
 
 
-## Nehemiah 13
+## Nehemiah 13 — Nehemiah's Final Reforms
 
 ### Summary
 

@@ -37,7 +37,7 @@ Lord, we ask for the presence of Your Holy Spirit as we study the book of Ezra. 
 ---
 
 
-## Ezra 1
+## Ezra 1 — Cyrus's Decree to Rebuild
 
 ### Summary
 
@@ -85,7 +85,7 @@ The silver, even in the hands of the king or the state, belongs to God too (Psal
 ---
 
 
-## Ezra 2
+## Ezra 2 — The Census of the Returning Exiles
 
 ### Summary
 
@@ -127,7 +127,7 @@ Ezra 2 records the census of the exiles who returned with Zerubbabel — familie
 ---
 
 
-## Ezra 3
+## Ezra 3 — The Altar and Temple Foundation Restored
 
 ### Summary
 
@@ -171,7 +171,7 @@ The altar is rebuilt and the temple's foundation is laid, drawing a mixed respon
 ---
 
 
-## Ezra 4
+## Ezra 4 — Opposition Halts the Work
 
 ### Summary
 
@@ -209,7 +209,7 @@ Local opponents oppose the rebuilding work, using letters and accusations to pre
 ---
 
 
-## Ezra 5
+## Ezra 5 — The Work Resumes
 
 ### Summary
 
@@ -267,7 +267,7 @@ Encouraged by the prophets Haggai and Zechariah, Zerubbabel and Jeshua resume th
 ---
 
 
-## Ezra 6
+## Ezra 6 — The Temple Is Completed
 
 ### Summary
 
@@ -317,7 +317,7 @@ King Darius finds Cyrus's original decree, orders the opposition to cease and to
 ---
 
 
-## Ezra 7
+## Ezra 7 — Ezra Comes to Jerusalem
 
 ### Summary
 
@@ -362,7 +362,7 @@ Ezra himself now enters the narrative, leading a second wave of exiles back to J
 ---
 
 
-## Ezra 8
+## Ezra 8 — Ezra Prepares for the Journey
 
 ### Summary
 
@@ -403,7 +403,7 @@ Ezra 8 profiles Ezra's preparations for the journey to Jerusalem — noticing th
 ---
 
 
-## Ezra 9
+## Ezra 9 — Ezra's Prayer of Confession
 
 ### Summary
 
@@ -454,7 +454,7 @@ Leaders report to Ezra that Israelites, priests, and Levites have widely interma
 ---
 
 
-## Ezra 10
+## Ezra 10 — The People Repent
 
 ### Summary
 
