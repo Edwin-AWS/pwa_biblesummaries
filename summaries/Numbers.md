@@ -395,6 +395,53 @@ God instructs Moses to make two silver trumpets to be sounded for communication 
 ---
 
 
+## Numbers 11
+
+
+### Summary
+
+The people arouse God's anger with their continued grumbling spirit.  But He relents in response to Moses' intercession (v1-3). God empowers seventy elders to share in the burden of leadership with Moses (v 4-30). People grumble again for meat; and Moses fervently prays to God for help; and In anger, God gives the people large quantities of quails to gorge themselves with its meat which they were craving for, but He punishes them for their ingratitude and gluttony (v 31-35).
+
+
+### Key Lessons
+
+
+1️⃣ **The power of Intercession**
+
+#️⃣ "When Moses prayed to the Lord, the fire was quenched" **(v1, 2).**
+
+⏩ Our God is a loving God who hears selfless intercessory prayers and  gives us second chances to start afresh when we have messed up.
+
+⏩ Let us do likewise with our fallen brethren and sisters.
+
+2️⃣ **Leaders Must Seek God's help (v 11-14)**
+
+⏩ Leaders must realise that the people they lead are God's; and only He will give the much-needed strength and wisdom to His servants.
+
+⏩ Any human effort to lead and manage God's people without God's guidance is an exercise in futility.
+
+3️⃣ **Empower Others and delegate duties**
+
+#️⃣ God empowered  seventy elders with the Holy Spirit  (v 16, 17) so that they could share the burden of leadership.
+
+⏩ Mentorship and succession programmes will ensure continuity.
+
+4️⃣ **Do Not Be Envious Of the Progress Of Others**
+
+#️⃣ Moses' rebuke of Joshua and his wish that God would put His Spirit on all the people to be Prophets (v 29).
+
+⏩ Reject any temptation that massages and  obsesses with  self-preservation and flattery of personal ego.
+
+⏩ Leaders are urged to emulate Moses' selfless character of wishing progress for others.
+
+
+> 🙏 **Prayer:** Our Lord and our God, thank you for Your patience in putting up with our ingratitude and grumblings.  Help us to cultivate a spirit of gratitude and selflessness; and to wish that others should also progress.  In Jesus' name we pray. Amen.
+
+
+
+---
+
+
 ## Numbers 12
 
 
@@ -542,64 +589,150 @@ The Lord God  allows venous serpents to terrorise the Israelites for their conti
 ### Key Lessons
 
 
-**The Reality of the Great Controversy**
+1️⃣ **Take It to God First**
+
+#️⃣ Israel made a vow to the Lord and He gave them victory (v 1-3).
+
+⏩ Seek God before facing your battles.
+
+2️⃣ **Murmuring Blinds Us to Mercy**
+
+#️⃣ The people despised the manna God faithfully provided (v 4-6).
+
+⏩ Gratitude guards the heart against rebellion.
+
+3️⃣ **Look and Live**
+
+#️⃣ Whoever looked at the bronze serpent lived (v 8, 9).
+
+⏩ We are saved by looking in faith to Christ, who was lifted up for us (John 3:14, 15).
+
+4️⃣ **God Provides and Gives Victory**
+
+#️⃣ God gave water at Beer, then victory over Sihon and Og (v 16-18, 21-35).
+
+⏩ The God who forgives also sustains us on the journey.
 
 
-1️⃣ The Reality of the Great Controversy
+> 🙏 **Prayer:** Our Father in heaven, thank you for your enduring love. Please give us the discernment to avoid the mistakes of the Israelites of old. In Jesus' name we pray. Amen.
 
-#️⃣ Satan, just like the Moabites, is trembling at the triumphant Advent of the Lord Jesus Christ.  (Revelation 1:7; Isaiah 19:1).
 
-⏩ And because he knows that he has but a little time left before his utter and final destruction, Satan is employing every strategem at his disposal, including  sorcery and deception, to entice many into apostasy. (1 Peter 5:8, 9).
+
+---
+
+
+## Numbers 22
+
+
+### Summary
+
+The victories of the advancing Israeli congregation instils fear among the Moabites - prompting their king, Balak, to dispatch messengers, with costly gifts and money, for prophet Balaam to curse the Israelites. Balaam gives in to covetousness and goes with the messengers against God's clear prohibition. His donkey saves the renegade prophet from an angel's sword.
+
+
+### Key Lessons
+
+
+1️⃣ **The Reality of the Great Controversy**
+
+#️⃣ Satan, just like the Moabites, is trembling at the triumphant Advent of the Lord Jesus Christ.  **(Revelation 1:7; Isaiah 19:1).**
+
+⏩ And because he knows that he has but a little time left before his utter and final destruction, Satan is employing every stratagem at his disposal, including  sorcery and deception, to entice many into apostasy. **(1 Peter 5:8, 9).**
 
 ⏩ Balaam's feeble response encouraged Balak to double his offer of gifts to entice the renegade prophet.
 
 ‼️ This is a serious warning to all believers that half-hearted rejection of Satan's overtures encourages him even more.
 
-⏩ Our response to Satan must be a resolute: "Get behind me Satan."
+⏩ Our response to Satan must be a resolute: _"Get behind me Satan."_
 
-**Spiritual Light Must Radiate Through Obedience**
-
-
-2️⃣ Spiritual Light Must Radiate Through Obedience
+2️⃣ **Spiritual Light Must Radiate Through Obedience**
 
 #️⃣ Balaam knew God's will concerning the blessedness of Israel, but he acted contrary to the light.
 
-⏩ Balaam's actions represent all christians who know the truth but do not live out the truth.
+⏩ Balaam's actions represent all Christians who know the truth but do not live out the truth.
 
-‼️ Faith without good works is dead faith (James 2:17,26).
+‼️ Faith without good works is dead faith **(James 2:17,26).**
 
 ⏩ We must not only be professors of faith. Rather, our faith must be manifested in our lives.
 
-⏩Our love for Christ must be revealed through obedience (John 14:15).
+⏩ Our love for Christ must be revealed through obedience **(John 14:15).**
 
-**Fear Not**
-
-
-3️⃣ Fear Not
+3️⃣ **Fear Not**
 
 #️⃣ Because Israel was blessed, no curse could prevail against them.
 
-⏩ Because Christ promised to be with His church to end of the age, we should not fear for our lives as we go about on God's mission (Romans 8:31; 2 Tim. 1:7; Matthew 10:28; Luke 12:4,5).
+⏩ Because Christ promised to be with His church to the end of the age, we should not fear for our lives as we go about on God's mission **(Romans 8:31; 2 Tim. 1:7; Matthew 10:28; Luke 12:4,5).**
 
-**Don't be "a Prophet for Profit"**
-
-
-4️⃣ Don't be "a Prophet for Profit"
+4️⃣ **Don't be "a Prophet for Profit"**
 
 #️⃣ Satan imperceptibly lured Balaam to indulge with covetousness until it took over Balaam's entire life.
 
-‼️ We can't please God and the "god of money" at the same time (1 Timothy 6:10; Luke 16:12,13; Matthew 6:24).
+‼️ We can't please God and the _"god of money"_ at the same time **(1 Timothy 6:10; Luke 16:12,13; Matthew 6:24).**
 
 ⏩ We should strive to have a good ending to our spiritual pilgrimage, not like Balaam.
 
-⏩ We should ever be vigilant against Satan's wiles (Ephesians 6:10-17).
+⏩ We should ever be vigilant against Satan's wiles **(Ephesians 6:10-17).**
 
 ‼️ Beware of the first step in the direction of sin.
 
-⏩ "Balaam was once a good man and prophet of God; but he had apostatised, and had given in to covetousness.......; He (Balaam) loved wages of unrighteousness, which God declares to be idolatry, and had made him a time server, and through this one fault, Satan gained entire control of him. It was this that caused his ruin. The tempter is ever presenting worldly gain and honour to entice men from the service of God. He will tell them it is their over- consciousness that keeps them from propsperity. Thus, many are induced to venture out of the path of strict integrity. One wrong step makes the next easier, and they become more and more presumptuous."  (Ellen G. White: Patriarchs and Prophets, p. 461).
+⏩ _"Balaam was once a good man and prophet of God; but he had apostatised, and had given in to covetousness.......; He (Balaam) loved wages of unrighteousness, which God declares to be idolatry, and had made him a time server, and through this one fault, Satan gained entire control of him. It was this that caused his ruin. The tempter is ever presenting worldly gain and honour to entice men from the service of God. He will tell them it is their over-consciousness that keeps them from prosperity. Thus, many are induced to venture out of the path of strict integrity. One wrong step makes the next easier, and they become more and more presumptuous."_  **(Ellen G. White: Patriarchs and Prophets, p. 461).**
 
 
-> 🙏 **Prayer:** Our Father in heaven, thank you for your enduring love. Please give us the discernment to avoid the mistakes of the Israelites of old. In Jesus' name we pray. Amen.
+> 🙏 **Prayer:** Our Heavenly Father, thank you for your enduring love and protection for your people. Help us to jealously guard our hearts from the sin of greed and covetousness. In Jesus' name we pray. Amen.
+
+
+
+---
+
+
+## Numbers 23
+
+
+### Summary
+
+The events narrated in Numbers chapter 23 are a continuation from the immediate preceding chapter. In this chapter, we see God overriding Balaam's stubborn will by putting words into the mouth of the renegade prophet to bless the Israelites right in the presence and hearing of Balak, the Moabites' king and his high ranking officials- not once, but three times!
+
+
+### Key Lessons
+
+
+1️⃣ **God's Sovereignty will never be subverted**
+
+#️⃣ Balaam supposed that he could placate God and get Him to reconcile with the renegade prophet's sinful plans with the enormous amounts of sacrifices.
+
+⏩ God will not, and can never, be bribed by generous idolatrous sacrifices and offerings.
+
+⏩ It is only in trusting and obeying God's every word and commands that we can please God  **(1 Samuel 15:22).**
+
+‼️ It's an exercise in futility trying to undermine God's will.
+
+2️⃣ **The Deadly First Step in The Direction of Sin**
+
+⏩ _"It is a perilous thing to allow an unchristian trait to live in the heart. One cherished sin will, little by little, debase the character, bringing all its nobler powers into subjection to the evil desire. The removal of one safeguard from the conscience, the indulgence of one evil habit, one neglect of the high claims of duty, breaks down the defenses of the soul and opens the way for Satan to come in and lead us astray. The only safe course is to let our prayers go forth daily from a sincere heart as David did in Psalm 17: 5"_  **(Ellen G. White: Patriarchs and Prophets, p. 473).**
+
+3️⃣ **Blessed in The Presence of Your Enemies**
+
+#️⃣ Balaam thrice pronounced God's blessings upon Israel in Balak's presence.
+
+⏩ Your enemies will not stand in the way of your blessings. **(Psalm 23:5).**
+
+4️⃣ **God's Patience Revealed**
+
+#️⃣ Instead of striking him to death, God put up with Balaam - He even put His words in the mouth of the unworthy prophet.
+
+⏩ We, whose fate was eternal condemnation because of our waywardness, are still alive and have hope of eternal salvation - thanks to God's forbearance and abundant mercies.
+
+⏩ We should be just as merciful and gracious to our fellow fallen brethren.
+
+5️⃣ **No Obedience, No Reward**
+
+#️⃣ Balaam's presumptuous prayer to be allowed to die the death of the righteous (v.10):
+
+⏩ God will not, and does not reward disobedience.
+
+⏩ _"The fate of Balaam was similar to that of Judas; and their characters bear marked resemblance to each other. Both Balaam and Judas, had received great light and enjoyed special privileges, but a single cherished sin poisoned the entire character and caused their destruction."_ **(Ellen G. White: Patriarchs and Prophets, p. 472,473).**
+
+
+> 🙏 **Prayer:** Our God, our Father in heaven. Thank you for your love and  forbearance with us in spite of our many failures. Help us to keep away from indulgence with the sin of covetousness. In the name of Jesus Christ we pray. Amen.
 
 
 
