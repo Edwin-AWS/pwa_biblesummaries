@@ -1,5 +1,5 @@
 // Bible Summaries PWA — Service Worker
-const CACHE_NAME = 'bible-summaries-v8';
+const CACHE_NAME = 'bible-summaries-v9';
 // Bible text never changes, so it has its own cache that app updates keep.
 // Only rename this if you ever correct a Bible file.
 const BIBLE_CACHE = 'bible-text-v1';
@@ -157,13 +157,14 @@ self.addEventListener('fetch', event => {
   // version.json: network-only with cache fallback (for update detection)
   if (event.request.url.includes('version.json')) {
     event.respondWith(
-      fetch(event.request).catch(() => caches.match(event.request))
+      fetch(event.request, { cache: 'no-store' }).catch(() => caches.match(event.request))
     );
     return;
   }
 
+  // 'no-cache' asks the server whether the file changed, so new uploads show straight away
   event.respondWith(
-    fetch(event.request)
+    fetch(event.request, { cache: 'no-cache' })
       .then(response => {
         // Only cache valid same-origin or CORS responses — never opaque/error responses
         if (

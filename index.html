@@ -808,6 +808,8 @@
       .right.full{flex:1;min-height:0}
       .left.split,.right.split{padding:10px 15px}
       .split .nav-buttons,.right.split #backToBooksBtn,.left.split .panel-heading{display:none!important}
+      .right.split .panel-heading{padding:6px 2px 4px;margin:0 0 6px;font-size:1rem}
+      .right.split #chapterContent{margin-top:0}
     }
 
     /* ── Panels stay fully on screen ── */
@@ -837,6 +839,53 @@
     .search-scope button.active{background:var(--gold);border-color:var(--gold);color:#1c2b3a}
     .search-scope button:disabled{opacity:.4}
 
+    /* ── Offline note, install card, selection bar ── */
+    .offline-indicator{bottom:84px!important;right:auto!important;left:12px;padding:8px 14px!important;font-size:13px!important;cursor:pointer}
+    .install-card{position:fixed;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));width:min(300px,calc(100% - 24px));box-sizing:border-box;background:#1c2b3a;color:#fff;border:1px solid var(--gold);border-radius:14px;padding:12px 14px;display:none;z-index:9998;box-shadow:0 6px 20px rgba(0,0,0,.35);font:14px/1.4 Inter,Arial,sans-serif}
+    .install-card.show{display:block}
+    .install-card strong{display:block;color:var(--gold);margin-bottom:2px}
+    .install-card .ic-row{display:flex;gap:8px;margin-top:10px;align-items:center}
+    .install-card button{border:0;border-radius:10px;min-height:38px;padding:0 14px;font:600 14px Inter,Arial,sans-serif;cursor:pointer}
+    .install-card .ic-go{background:var(--gold);color:#1c2b3a}
+    .install-card .ic-x{position:absolute;top:4px;right:6px;background:transparent;color:#fff;font-size:20px;min-height:32px;padding:0 8px}
+    .select-bar{position:fixed;left:10px;right:10px;bottom:calc(76px + env(safe-area-inset-bottom,0px));max-width:620px;margin:0 auto;background:#1c2b3a;color:#fff;border:1px solid var(--gold);border-radius:14px;padding:8px 10px;display:none;align-items:center;gap:8px;z-index:9997;box-shadow:0 6px 20px rgba(0,0,0,.35);font:600 14px Inter,Arial,sans-serif}
+    .select-bar.show{display:flex}
+    .select-bar span{flex:1;min-width:0}
+    .select-bar button{border:0;border-radius:10px;min-height:40px;padding:0 14px;background:rgba(255,255,255,.14);color:#fff;font:600 14px Inter,Arial,sans-serif;cursor:pointer}
+    .select-bar .sb-share{background:var(--gold);color:#1c2b3a}
+    .verse.selected{background:rgba(201,168,76,.28)!important;border-left-color:var(--gold)!important}
+    body.selecting #chapterContent{padding-bottom:84px}
+    /* ── Foreword & Contributors ── */
+    .about-panel{position:fixed;inset:0;z-index:10010;background:var(--bg-primary);color:var(--text-primary);display:none;flex-direction:column}
+    .about-panel.open{display:flex}
+    .about-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(8px + env(safe-area-inset-top,0px)) 8px 8px 18px;background:#1c2b3a;color:#fff;border-bottom:3px solid var(--gold);font:600 20px Cinzel,Georgia,serif}
+    .about-head button{border:0;border-radius:10px;width:44px;height:44px;background:rgba(255,255,255,.12);color:#fff;font-size:24px;cursor:pointer}
+    .about-body{flex:1;overflow-y:auto;padding:20px 20px calc(30px + env(safe-area-inset-bottom,0px));max-width:680px;width:100%;margin:0 auto;box-sizing:border-box;line-height:1.7}
+    .about-body h3{font:600 22px Cinzel,Georgia,serif;margin:22px 0 8px;color:var(--text-primary)}
+    .about-body p{margin:0 0 12px}
+    .about-body .ph{color:var(--text-secondary);font-style:italic}
+    .contrib{border:1px solid var(--border-color);border-radius:12px;padding:12px 14px;margin-bottom:10px;background:var(--bg-scripture)}
+    .contrib b{display:block}.contrib small{color:var(--text-secondary)}
+    button.home-by{display:block;width:100%;background:none;border:0;cursor:pointer;line-height:1.6;padding:8px}
+    button.home-by u{color:var(--gold)}
+    .summary-byline{font:italic 14px Inter,Arial,sans-serif;color:var(--text-secondary);margin:0 0 10px}
+
+    /* ── Verse popup: never taller than the screen, 5 verses at a time ── */
+    .verse-ref-modal{display:flex;flex-direction:column;max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);padding:0;overflow:hidden}
+    .vr-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 6px 6px 18px;border-bottom:1px solid var(--border-color);flex:0 0 auto}
+    .vr-head .verse-ref-ref{margin:0;font-size:13px}
+    .vr-x{border:0;border-radius:10px;width:44px;height:44px;background:rgba(128,128,128,.14);color:var(--text-primary);font-size:26px;line-height:1;cursor:pointer;flex:0 0 auto}
+    .verse-ref-text{flex:1 1 auto;min-height:0;overflow-y:auto;padding:14px 18px;overscroll-behavior:contain}
+    .vr-pager{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-top:1px solid var(--border-color);flex:0 0 auto;font:600 13px Inter,Arial,sans-serif;color:var(--text-secondary)}
+    .vr-pager button{border:0;border-radius:10px;min-height:40px;padding:0 14px;background:#1c2b3a;color:#fff;font:600 14px Inter,Arial,sans-serif;cursor:pointer}
+    .vr-pager button:disabled{opacity:.35}
+
+    /* ── Tighter summary top (Split and full Summary) ── */
+    .left{padding-top:6px!important}
+    .left .panel-heading{padding-top:4px;margin-top:0}
+    #summaryContent>:first-child,#summaryContent h1:first-child,#summaryContent h2:first-child{margin-top:0}
+    #summaryContent h1,#summaryContent h2{margin-top:6px}
+
 </style>
   <!-- Firebase -->
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
@@ -854,6 +903,7 @@
     <button onclick="openBhPanel('notes');closeMenu()"><span>▤</span>Notes</button>
     <button onclick="openBhPanel('highlights');closeMenu()"><span>▧</span>Highlights</button>
     <button onclick="openBhPanel('summaryhl');closeMenu()"><span>▤</span>Saved Summaries</button>
+    <button onclick="closeMenu();openAbout()"><span>✍</span>Foreword &amp; Contributors</button>
     <button onclick="closeMenu();showVerseOfDay()"><span>🪔</span>Verse of the Day</button>
   </nav>
 </aside>
@@ -923,7 +973,7 @@
 <section id="homeScreen">
   <button class="home-card hero" id="homeContinue" onclick="event.stopPropagation();homeContinueReading()">Continue reading<strong id="homeContinueLabel"></strong></button>
   <button class="home-card" onclick="event.stopPropagation();showVerseOfDay()">🪔 Verse of the Day<strong>Read today’s verse</strong></button>
-  <p class="home-by">By Mateo the Preacher</p>
+  <button class="home-by" onclick="openAbout()">Written by Elders, Pastors and Preachers of the church<br><u>Foreword &amp; Contributors</u></button>
 </section>
 
 <!-- Main content -->
@@ -1043,9 +1093,17 @@
 
   // ── Offline ───────────────────────────────────────────────────
   const offlineEl = document.getElementById('offlineIndicator');
-  window.addEventListener('online',  () => offlineEl.classList.remove('show'));
-  window.addEventListener('offline', () => offlineEl.classList.add('show'));
-  if (!navigator.onLine) offlineEl.classList.add('show');
+  // The offline note appears briefly, then gets out of the way (tap to close it sooner).
+  let offlineTimer = null;
+  function flashOffline() {
+    offlineEl.classList.add('show');
+    clearTimeout(offlineTimer);
+    offlineTimer = setTimeout(() => offlineEl.classList.remove('show'), 3500);
+  }
+  offlineEl.addEventListener('click', () => offlineEl.classList.remove('show'));
+  window.addEventListener('online',  () => { clearTimeout(offlineTimer); offlineEl.classList.remove('show'); });
+  window.addEventListener('offline', flashOffline);
+  if (!navigator.onLine) flashOffline();
 
   // ── Bible JSON cache ──────────────────────────────────────────
   const bibleCache = {};
@@ -1150,7 +1208,7 @@
 
   // ── Auto-update checker ───────────────────────────────────────
   const STORED_VERSION_KEY = 'app-version';
-  const CACHE_NAME = 'bible-summaries-v8'; // keep in sync with service-worker.js's CACHE_NAME
+  const CACHE_NAME = 'bible-summaries-v9'; // keep in sync with service-worker.js's CACHE_NAME
   const summaryCache = {};
 
   // Generic app-version bump (code/feature updates) — unrelated to book content.
@@ -1328,12 +1386,31 @@
     return out;
   }
 
+  let vrMatched = [], vrPage = 0;
+  const VR_PAGE_SIZE = 5;
+
+  function renderVerseRefPage() {
+    const total = vrMatched.length, pages = Math.ceil(total / VR_PAGE_SIZE);
+    const slice = vrMatched.slice(vrPage * VR_PAGE_SIZE, (vrPage + 1) * VR_PAGE_SIZE);
+    const textEl = document.getElementById('verseRefText');
+    textEl.innerHTML = slice.map(v => `<span class="vr-num">${v.verse}</span>${esc(v.text)}`).join(' ');
+    textEl.scrollTop = 0;
+    const pager = document.getElementById('verseRefPager');
+    pager.style.display = pages > 1 ? 'flex' : 'none';
+    document.getElementById('vrPage').textContent = `Verses ${slice[0].verse}–${slice[slice.length - 1].verse} · ${vrPage + 1}/${pages}`;
+    document.getElementById('vrPrev').disabled = vrPage === 0;
+    document.getElementById('vrNext').disabled = vrPage >= pages - 1;
+  }
+
+  function verseRefPage(d) { vrPage += d; renderVerseRefPage(); }
+
   async function openVerseRefPopup(ref) {
     const overlay  = document.getElementById('verseRefOverlay');
     const titleEl  = document.getElementById('verseRefTitle');
     const textEl   = document.getElementById('verseRefText');
     titleEl.textContent = ref;
     textEl.textContent = 'Loading…';
+    document.getElementById('verseRefPager').style.display = 'none';
     overlay.classList.add('show');
     const m = ref.match(/^(.+?)\s(\d{1,3}):(.+)$/);
     if (!m) { textEl.textContent = "Couldn't parse that reference."; return; }
@@ -1350,10 +1427,9 @@
         ? verses.filter(v => wantedVerses.includes(v.verse))
         : verses;
       if (!matched.length) { textEl.textContent = `Couldn't find those verses in ${version.toUpperCase()}.`; return; }
-      textEl.innerHTML = matched
-        .sort((a,b) => a.verse - b.verse)
-        .map(v => `<span class="vr-num">${v.verse}</span>${esc(v.text)}`)
-        .join(' ');
+      vrMatched = matched.slice().sort((a,b) => a.verse - b.verse);
+      vrPage = 0;
+      renderVerseRefPage();
     } catch(err) {
       textEl.textContent = `Couldn't load that verse: ${err.message}`;
     }
@@ -1559,9 +1635,11 @@
     const backBtn = document.getElementById('backToBooksBtn');
     if (backBtn) backBtn.style.display = 'inline-flex';
     const wasSummaryView = currentView === 'summary';
-    if (wasSummaryView) setView('scripture');
+    // Opening a chapter from the picker goes to the Bible; Next/Previous and swipes stay on the Summary.
+    if (wasSummaryView && navDir === 0) setView('scripture');
     loadSummary(book, chNum, navDir);
-    if (!wasSummaryView && (currentView === 'split' || currentView === 'scripture')) loadChapter(navDir);
+    if (currentView === 'split' || currentView === 'scripture') loadChapter(navDir);
+    updateSummaryByline();
     initCqSection();
     localStorage.setItem('last-book', book);
     localStorage.setItem('last-chapter', chNum);
@@ -1651,6 +1729,7 @@
   // ── Bible text from local JSON ────────────────────────────────
   async function loadChapter(navDir = 0) {
     if (!currentBook) return;
+    clearSelection(true);
     const content = document.getElementById('chapterContent');
     const version = document.getElementById('versionSelect').value;
     document.getElementById('chapterHeading').textContent = `${currentBook} ${currentChapterNum} · ${version.toUpperCase()}`;
@@ -2124,8 +2203,8 @@
   // ── Init ──────────────────────────────────────────────────────
 
   // ── App URL ──────────────────────────────────────────────────
-  const APP_URL = 'https://edwin-aws.github.io/pwa_biblesummaries/';
-  const APP_CREDIT = 'via @MateoThePreacher\n' + APP_URL;
+  const APP_URL = 'https://edwin-aws.github.io/pwa_biblesummaries';
+  const APP_CREDIT = 'Bible Summaries ' + APP_URL;
 
   // ── Annotations storage ───────────────────────────────────────
   function getAnnotations() {
@@ -2262,6 +2341,7 @@
     let pressTimer = null, pressStartY = 0;
     el.addEventListener('touchstart', (e) => {
       pressStartY = e.touches[0].clientY;
+      if (selectMode) return;
       pressTimer = setTimeout(() => { openVersePopup(el, vkey); }, 500);
     }, {passive:true});
     el.addEventListener('touchmove', (e) => {
@@ -2270,7 +2350,8 @@
       }
     }, {passive:true});
     el.addEventListener('touchend',   () => { if (pressTimer) { clearTimeout(pressTimer); pressTimer = null; } });
-    el.addEventListener('contextmenu', (e) => { e.preventDefault(); openVersePopup(el, vkey); });
+    el.addEventListener('contextmenu', (e) => { e.preventDefault(); if (!selectMode) openVersePopup(el, vkey); });
+    el.addEventListener('click', () => { if (selectMode) toggleVerseSelected(el); });
     return el;
   }
 
@@ -2420,6 +2501,10 @@ ${APP_CREDIT}`;
   function shareVerse() {
     shareMode = 'verse';
     shareContent = verseShareText();
+    {
+      const parts = activeVerseKey.split(':');
+      shareCard = { kind: 'verse', file: 'bible-verse', title: `${parts[0]} ${parts[1]}:${parts[2]} · ${document.getElementById('versionSelect').value.toUpperCase()}`, blocks: [{ t: 'v', n: parts[2], text: activeVerseText }] };
+    }
     positionSharePopup(document.getElementById('versePopup'));
     closeVersePopup();
     document.getElementById('sharePopupTitle').textContent = 'Share Verse';
@@ -2525,6 +2610,7 @@ ${APP_CREDIT}`;
 
   function shareSummary() {
     shareMode = 'summary';
+    shareCard = null;
     const title = `${currentBook} ${currentChapterNum} — Bible Summary`;
     const contEl = document.getElementById('summaryContent');
     const rawText = contEl ? contEl.innerText.trim() : '';
@@ -2559,61 +2645,299 @@ ${APP_CREDIT}`;
       window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
     } else if (method === 'native') {
       if (navigator.share) {
-        navigator.share({ title: 'Bible Summaries by Mateo', text }).catch(() => {});
+        navigator.share({ title: 'Bible Summaries', text }).catch(() => {});
       } else { showToast('Share not supported on this browser'); }
     } else if (method === 'email') {
       const subject = shareMode === 'verse' ? 'Bible verse for you' : `Bible Summary — ${currentBook} ${currentChapterNum}`;
       window.open(`mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`);
     } else if (method === 'image') {
-      shareAsImage(text);
+      shareAsImage();
     }
   }
 
-  function shareAsImage(text) {
-    const canvas = document.getElementById('shareCanvas');
-    const W = 800, H = 480;
-    canvas.width = W; canvas.height = H;
-    const ctx = canvas.getContext('2d');
-    // Background
-    ctx.fillStyle = '#1c2b3a';
-    ctx.fillRect(0, 0, W, H);
-    // Gold border
-    ctx.strokeStyle = '#c9a84c'; ctx.lineWidth = 6;
-    ctx.strokeRect(16, 16, W-32, H-32);
-    // Icon
-    ctx.font = '48px serif'; ctx.textAlign = 'center';
-    ctx.fillText('📖', W/2, 70);
-    // Quote text — wrap it
-    ctx.fillStyle = '#fff'; ctx.font = '22px Georgia,serif';
-    ctx.textAlign = 'center';
-    const lines = wrapText(ctx, text.split('\n')[0].replace(/"/g,''), W - 100, 22);
-    lines.forEach((line, i) => ctx.fillText(line, W/2, 120 + i*34));
-    // Reference
-    const refLine = text.split('\n')[1] || '';
-    ctx.fillStyle = '#c9a84c'; ctx.font = 'bold 18px Arial';
-    ctx.fillText(refLine, W/2, 120 + lines.length * 34 + 30);
-    // Credit
-    ctx.fillStyle = '#aaa'; ctx.font = '14px Arial';
-    ctx.fillText('@MateoThePreacher  ·  ' + APP_URL, W/2, H - 40);
-    // Download
-    const a = document.createElement('a');
-    a.download = 'bible-verse.png';
-    a.href = canvas.toDataURL('image/png');
-    a.click();
-    showToast('🖼 Image saved!');
+  // ── Share as picture ──────────────────────────────────────────
+  let shareCard = null;
+
+  function summaryCard() {
+    const contEl = document.getElementById('summaryContent');
+    const blocks = [];
+    const title = `${currentBook} ${currentChapterNum}`;
+    contEl.querySelectorAll('h1,h2,h3,h4,p,li,blockquote').forEach(el => {
+      if (el.tagName === 'P' && el.closest('li, blockquote')) return;
+      const text = el.innerText.replace(/\s+/g, ' ').trim();
+      if (!text) return;
+      if (/^H\d$/.test(el.tagName)) { if (text.toLowerCase().replace(/\s+/g,' ').includes(title.toLowerCase()) && !blocks.length) return; blocks.push({ t: 'h', text }); }
+      else if (el.tagName === 'LI') blocks.push({ t: 'p', text: '• ' + text });
+      else if (el.tagName === 'BLOCKQUOTE') blocks.push({ t: 'q', text });
+      else blocks.push({ t: 'p', text });
+    });
+    return { kind: 'summary', file: `${currentBook}-${currentChapterNum}-summary`.replace(/\s+/g, ''), title, subtitle: 'Chapter Summary', blocks };
   }
 
-  function wrapText(ctx, text, maxW, fontSize) {
-    const words = text.split(' ');
-    const lines = []; let cur = '';
+  function wrapLines(ctx, text, maxW) {
+    const words = text.split(' '); const lines = []; let cur = '';
     for (const w of words) {
       const test = cur ? cur + ' ' + w : w;
-      if (ctx.measureText(test).width > maxW) { lines.push(cur); cur = w; }
-      else cur = test;
+      if (cur && ctx.measureText(test).width > maxW) { lines.push(cur); cur = w; } else cur = test;
     }
     if (cur) lines.push(cur);
     return lines;
   }
+
+  async function renderCardPages(card) {
+    const W = 1080, MAXH = 1440, M = 78, TOP = 170, FOOT = 120;
+    const mk = () => { const c = document.createElement('canvas'); c.width = W; c.height = 10; return c; };
+    const m = mk().getContext('2d');
+    const chars = card.blocks.reduce((n, b) => n + b.text.length, 0);
+    const big = card.kind !== 'summary' && chars < 320;
+    const sty = {
+      h: { font: '600 36px Cinzel, Georgia, serif', color: '#c9a84c', lh: 50, before: 16, after: 6, indent: 0 },
+      p: { font: `${big ? 42 : 31}px Georgia, 'Lora', serif`, color: '#ffffff', lh: big ? 62 : 46, before: 0, after: big ? 18 : 14, indent: 0 },
+      q: { font: `italic 31px Georgia, 'Lora', serif`, color: '#f0e3b4', lh: 46, before: 8, after: 14, indent: 24 },
+      v: { font: `${big ? 42 : 31}px Georgia, 'Lora', serif`, color: '#ffffff', lh: big ? 62 : 46, before: 0, after: big ? 18 : 14, indent: big ? 0 : 58 }
+    };
+    // Break everything into lines
+    const items = [];
+    card.blocks.forEach(b => {
+      const st = sty[b.t]; m.font = st.font;
+      const lines = wrapLines(m, b.text, W - 2 * M - st.indent - (b.t === 'q' ? 24 : 0));
+      lines.forEach((line, i) => items.push({ b, st, line, first: i === 0, last: i === lines.length - 1 }));
+    });
+    const titleLines = (() => { m.font = '600 54px Cinzel, Georgia, serif'; return wrapLines(m, card.title, W - 2 * M); })();
+    const titleH = titleLines.length * 68 + (card.subtitle ? 50 : 10) + 24;
+    const hOf = it => it.st.lh + (it.first ? it.st.before : 0) + (it.last ? it.st.after : 0);
+    // Pages
+    const pages = []; let page = { items: [], h: 0 }; let avail = MAXH - TOP - FOOT - titleH - 24;
+    items.forEach((it, i) => {
+      const need = hOf(it) + (it.b.t === 'h' && it.first ? (items[i + 1] ? hOf(items[i + 1]) * 2 : 0) : 0);
+      if (page.items.length && page.h + need > avail) { pages.push(page); page = { items: [], h: 0 }; avail = MAXH - TOP - FOOT - 64; }
+      page.items.push(it); page.h += hOf(it);
+    });
+    pages.push(page);
+    const blobs = [];
+    for (let pi = 0; pi < pages.length; pi++) {
+      const pg = pages[pi]; const first = pi === 0;
+      const head = first ? titleH : 60;
+      const H = pages.length === 1 ? Math.max(1080, TOP + head + pg.h + FOOT + 40) : MAXH;
+      const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+      const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#22364a'); g.addColorStop(1, '#0f1b27');
+      x.fillStyle = g; x.fillRect(0, 0, W, H);
+      x.strokeStyle = '#c9a84c'; x.lineWidth = 5; x.strokeRect(26, 26, W - 52, H - 52);
+      x.globalAlpha = .4; x.lineWidth = 1.5; x.strokeRect(40, 40, W - 80, H - 80); x.globalAlpha = 1;
+      x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+      x.fillStyle = '#c9a84c'; x.font = '600 30px Cinzel, Georgia, serif'; x.fillText('📖  BIBLE SUMMARIES', W / 2, 112);
+      let y = TOP;
+      if (first) {
+        x.fillStyle = '#ffffff'; x.font = '600 54px Cinzel, Georgia, serif';
+        titleLines.forEach(l => { y += 68; x.fillText(l, W / 2, y); });
+        if (card.subtitle) { y += 48; x.fillStyle = '#c9a84c'; x.font = 'italic 30px Georgia, serif'; x.fillText(card.subtitle, W / 2, y); }
+        y += 24;
+      } else {
+        x.fillStyle = '#c9a84c'; x.font = 'italic 28px Georgia, serif'; x.fillText(`${card.title} — continued`, W / 2, y + 20); y += 60;
+      }
+      if (pages.length === 1 && card.kind !== 'summary') y += Math.max(0, (H - FOOT - 20 - y - pg.h) / 2 - 10);
+      x.textAlign = 'left';
+      pg.items.forEach(it => {
+        const st = it.st; if (it.first) y += st.before; y += st.lh;
+        x.fillStyle = st.color; x.font = st.font;
+        const px = M + st.indent;
+        if (it.b.t === 'v' && it.first && st.indent) { x.fillStyle = '#c9a84c'; x.font = '700 28px Arial, sans-serif'; x.fillText(it.b.n, M, y); x.fillStyle = st.color; x.font = st.font; }
+        if (it.b.t === 'q') { x.fillStyle = '#c9a84c'; x.fillRect(M, y - st.lh + 12, 4, st.lh - 8); x.fillStyle = st.color; }
+        if (card.kind !== 'summary' && big) { x.textAlign = 'center'; x.fillText(it.line, W / 2, y); x.textAlign = 'left'; }
+        else x.fillText(it.line, px + (it.b.t === 'q' ? 24 : 0), y);
+        if (it.last) y += st.after;
+      });
+      x.textAlign = 'center'; x.fillStyle = '#c9a84c'; x.globalAlpha = .6; x.fillRect(M, H - FOOT + 6, W - 2 * M, 1.5); x.globalAlpha = 1;
+      x.font = '600 26px Cinzel, Georgia, serif'; x.fillText('Bible Summaries', W / 2, H - 88);
+      x.fillStyle = '#b6bfcc'; x.font = '22px Arial, sans-serif'; x.fillText(APP_URL.replace('https://', ''), W / 2, H - 56);
+      if (pages.length > 1) { x.textAlign = 'right'; x.fillStyle = '#c9a84c'; x.font = '600 24px Arial, sans-serif'; x.fillText(`${pi + 1} / ${pages.length}`, W - 70, 112); }
+      blobs.push(await new Promise(r => c.toBlob(r, 'image/png')));
+    }
+    return blobs;
+  }
+
+  async function shareAsImage() {
+    const card = shareMode === 'summary' ? summaryCard() : shareCard;
+    if (!card || !card.blocks.length) { showToast('Nothing to turn into a picture yet'); return; }
+    showToast('🖼 Making your picture…');
+    try { await Promise.all([document.fonts.load('600 36px Cinzel'), document.fonts.load('31px Georgia')]); } catch (e) {}
+    const blobs = await renderCardPages(card);
+    const files = blobs.map((b, i) => new File([b], `${card.file}${blobs.length > 1 ? '-' + (i + 1) : ''}.png`, { type: 'image/png' }));
+    if (navigator.canShare && navigator.canShare({ files })) {
+      try { await navigator.share({ files, text: APP_CREDIT }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    files.forEach((f, i) => setTimeout(() => {
+      const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }, i * 500));
+    showToast(files.length > 1 ? `🖼 ${files.length} pictures saved` : '🖼 Picture saved');
+  }
+
+  // ── Select several verses ─────────────────────────────────────
+  let selectMode = false;
+
+  function startSelectMode() {
+    const el = activeVerseEl;
+    closeVersePopup();
+    selectMode = true;
+    document.body.classList.add('selecting');
+    if (el) el.classList.add('selected');
+    updateSelectBar();
+  }
+
+  function toggleVerseSelected(el) { el.classList.toggle('selected'); updateSelectBar(); }
+
+  function selectedVerses() {
+    return [...document.querySelectorAll('#chapterContent .verse.selected')].map(el => ({
+      n: parseInt(el.querySelector('.verse-number').textContent, 10),
+      text: el.querySelector('.verse-text').textContent
+    })).sort((a, b) => a.n - b.n);
+  }
+
+  function compactRange(nums) {
+    const out = []; let start = nums[0], prev = start;
+    nums.slice(1).concat([null]).forEach(n => {
+      if (n === prev + 1) { prev = n; return; }
+      out.push(start === prev ? `${start}` : `${start}–${prev}`);
+      start = n; prev = n;
+    });
+    return out.join(', ');
+  }
+
+  function updateSelectBar() {
+    const n = document.querySelectorAll('#chapterContent .verse.selected').length;
+    document.getElementById('selectCount').textContent = n === 1 ? '1 verse' : `${n} verses`;
+    document.getElementById('selectBar').classList.toggle('show', selectMode);
+  }
+
+  function clearSelection(leave) {
+    document.querySelectorAll('#chapterContent .verse.selected').forEach(el => el.classList.remove('selected'));
+    if (leave) { selectMode = false; document.body.classList.remove('selecting'); }
+    updateSelectBar();
+  }
+
+  function selectionShareText(v) {
+    const ver = document.getElementById('versionSelect').value.toUpperCase();
+    const ref = `${currentBook} ${currentChapterNum}:${compactRange(v.map(x => x.n))}`;
+    return { ref, ver, text: `${v.map(x => `${x.n} ${x.text}`).join('\n')}\n— ${ref} (${ver})\n\n${APP_CREDIT}` };
+  }
+
+  function copySelected() {
+    const v = selectedVerses(); if (!v.length) return showToast('Tap verses to select them');
+    const t = selectionShareText(v).text;
+    navigator.clipboard.writeText(t).catch(() => {
+      const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+    });
+    showToast('📋 Verses copied!');
+  }
+
+  function shareSelected() {
+    const v = selectedVerses(); if (!v.length) return showToast('Tap verses to select them');
+    const t = selectionShareText(v);
+    shareMode = 'verse'; shareContent = t.text;
+    shareCard = { kind: 'verses', file: 'bible-verses', title: `${t.ref} · ${t.ver}`, blocks: v.map(x => ({ t: 'v', n: x.n, text: x.text })) };
+    document.getElementById('sharePopupTitle').textContent = `Share ${v.length === 1 ? 'Verse' : v.length + ' Verses'}`;
+    positionSharePopup(document.getElementById('selectBar'));
+    document.getElementById('sharePopup').classList.add('show');
+  }
+
+
+  // ── Foreword & Contributors ───────────────────────────────────
+  // Replace the placeholders below with the real wording. Nothing else needs to change.
+  const FOREWORD = [
+    '[Foreword — write the welcome message and the purpose of these summaries here. Separate paragraphs with a new line item.]'
+  ];
+  const CONTRIBUTORS = [
+    { name: '[Name]', role: '[Title, e.g. Pastor / Elder / Minister]', covered: '[Books or chapters written]' }
+  ];
+  // Optional: credit shown under a chapter summary. Key = "Book" or "Book 3".
+  // Example: { 'Genesis': 'Elder Name', 'Genesis 3': 'Pastor Name' }
+  const SUMMARY_CREDITS = {};
+
+  function openAbout() {
+    const isPlaceholder = t => /^\[.*\]$/.test(t);
+    document.getElementById('aboutBody').innerHTML =
+      '<h3>Foreword</h3>' + FOREWORD.map(t => `<p class="${isPlaceholder(t) ? 'ph' : ''}">${esc(t)}</p>`).join('') +
+      '<h3>With thanks to the writers</h3>' +
+      '<p>These summaries were written by Elders, Pastors, Preachers and Ministers of the church.</p>' +
+      CONTRIBUTORS.map(c => `<div class="contrib"><b>${esc(c.name)}</b><small>${esc(c.role)}</small><br>${esc(c.covered)}</div>`).join('') +
+      '<h3>Compiled by</h3><p>Mateo the Preacher</p>';
+    document.getElementById('aboutPanel').classList.add('open');
+  }
+  function closeAbout() { document.getElementById('aboutPanel').classList.remove('open'); }
+
+  function updateSummaryByline() {
+    const cont = document.getElementById('summaryContent');
+    if (!cont || !cont.parentNode) return;
+    let el = document.getElementById('summaryByline');
+    if (!el) { el = document.createElement('p'); el.id = 'summaryByline'; el.className = 'summary-byline'; cont.parentNode.insertBefore(el, cont); }
+    const who = SUMMARY_CREDITS[`${currentBook} ${currentChapterNum}`] || SUMMARY_CREDITS[currentBook] || '';
+    el.textContent = who ? `Summary by ${who}` : '';
+    el.style.display = who ? 'block' : 'none';
+  }
+
+  // ── Install card (shown at most twice, never once installed) ──
+  let installEvent = null;
+  const isInstalled = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  const isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.MSStream;
+
+  function maybeShowInstall() {
+    if (isInstalled() || localStorage.getItem('install-done')) return;
+    const shown = parseInt(localStorage.getItem('install-shown') || '0', 10);
+    if (shown >= 2 || sessionStorage.getItem('install-seen')) return;
+    if (isIOS) {
+      document.getElementById('installText').textContent = 'Tap Share, then “Add to Home Screen”.';
+      document.getElementById('installRow').style.display = 'none';
+    } else if (!installEvent) return;
+    localStorage.setItem('install-shown', String(shown + 1));
+    sessionStorage.setItem('install-seen', '1');
+    document.getElementById('installCard').classList.add('show');
+  }
+  function dismissInstall() { document.getElementById('installCard').classList.remove('show'); }
+  async function runInstall() {
+    if (!installEvent) return dismissInstall();
+    installEvent.prompt();
+    try { await installEvent.userChoice; } catch (e) {}
+    installEvent = null; dismissInstall();
+  }
+  window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvent = e; setTimeout(maybeShowInstall, 8000); });
+  window.addEventListener('appinstalled', () => { localStorage.setItem('install-done', '1'); dismissInstall(); });
+  if (isIOS) setTimeout(maybeShowInstall, 8000);
+
+
+  // ── Back button: close whatever is open first, then press twice to leave ──
+  function closeTopOverlay() {
+    const on = (id, cls) => { const el = document.getElementById(id); return el && el.classList.contains(cls); };
+    if (on('verseRefOverlay', 'show')) { closeVerseRefPopup(); return true; }
+    if (on('votdModal', 'show')) { closeVotd(); return true; }
+    if (on('sharePopup', 'show')) { document.getElementById('sharePopup').classList.remove('show'); return true; }
+    if (on('versePopup', 'show')) { closeVersePopup(); return true; }
+    if (on('fontCtrl', 'show')) { document.getElementById('fontCtrl').classList.remove('show'); return true; }
+    if (on('aboutPanel', 'open')) { closeAbout(); return true; }
+    if (typeof selectMode !== 'undefined' && selectMode) { clearSelection(true); return true; }
+    if (on('bhPanel', 'open')) { closeBhPanel(); return true; }
+    if (on('settingsMenu', 'open')) { closeSettingsMenu(); return true; }
+    if (on('moreDropdown', 'open')) { closeMoreMenu(); return true; }
+    if (on('navigationDrawer', 'open') || on('dropdownMenu', 'open')) { closeMenu(); return true; }
+    if (on('summarySearchBar', 'show')) { closeSummarySearch(); return true; }
+    if (on('installCard', 'show')) { dismissInstall(); return true; }
+    return false;
+  }
+
+  let exitArmed = false;
+  history.replaceState({ bs: 'base' }, '');
+  history.pushState({ bs: 'guard' }, '');
+  window.addEventListener('popstate', () => {
+    if (closeTopOverlay()) { history.pushState({ bs: 'guard' }, ''); return; }
+    if (!exitArmed) {
+      exitArmed = true;
+      showToast('Press back again to exit');
+      history.pushState({ bs: 'guard' }, '');
+      setTimeout(() => { exitArmed = false; }, 2200);
+      return;
+    }
+    history.back();   // second press within 2 seconds: really leave
+  });
 
   // ── Toast ─────────────────────────────────────────────────────
   function showToast(msg) {
@@ -3039,6 +3363,7 @@ ${APP_CREDIT}`;
     <button class="pop-btn" id="btnHighlight" onclick="toggleHlSwatches()">🟡 Highlight</button>
     <button class="pop-btn" id="btnBookmark"  onclick="toggleBookmark()">🔖 Bookmark</button>
     <button class="pop-btn" id="btnNote"      onclick="toggleNoteInput()">📝 Note</button>
+    <button class="pop-btn" onclick="startSelectMode()">☑ Select verses</button>
     <button class="pop-btn" onclick="copyVerse()">📋 Copy</button>
     <button class="pop-btn" onclick="shareVerse()">↗ Share</button>
   </div>
@@ -3080,6 +3405,28 @@ ${APP_CREDIT}`;
   <button class="bh-export" onclick="exportAnnotations()">⬇ Export All</button>
 </div>
 
+<!-- Foreword & Contributors -->
+<div class="about-panel" id="aboutPanel" role="dialog" aria-label="Foreword and Contributors">
+  <div class="about-head"><span>Foreword &amp; Contributors</span><button onclick="closeAbout()" aria-label="Close">×</button></div>
+  <div class="about-body" id="aboutBody"></div>
+</div>
+
+<!-- Multi-verse selection bar -->
+<div class="select-bar" id="selectBar">
+  <span id="selectCount">0 verses</span>
+  <button onclick="copySelected()">📋 Copy</button>
+  <button class="sb-share" onclick="shareSelected()">↗ Share</button>
+  <button onclick="clearSelection(true)" aria-label="Cancel selection">✕</button>
+</div>
+
+<!-- Install card -->
+<div class="install-card" id="installCard">
+  <button class="ic-x" onclick="dismissInstall()" aria-label="Close">×</button>
+  <strong>📲 Install Bible Summaries</strong>
+  <span id="installText">Open it from your home screen, even offline.</span>
+  <div class="ic-row" id="installRow"><button class="ic-go" onclick="runInstall()">Install</button></div>
+</div>
+
 <!-- Copy toast -->
 <div class="copy-toast" id="copyToast">✅ Copied!</div>
 
@@ -3092,9 +3439,16 @@ ${APP_CREDIT}`;
 <!-- Verse reference popup (for refs clicked inside a summary) -->
 <div class="verse-ref-overlay" id="verseRefOverlay" onclick="if(event.target===this) closeVerseRefPopup()">
   <div class="verse-ref-modal">
-    <button class="modal-close" onclick="closeVerseRefPopup()">✕</button>
-    <div class="verse-ref-ref" id="verseRefTitle">Reference</div>
+    <div class="vr-head">
+      <div class="verse-ref-ref" id="verseRefTitle">Reference</div>
+      <button class="vr-x" onclick="closeVerseRefPopup()" aria-label="Close">×</button>
+    </div>
     <div class="verse-ref-text" id="verseRefText">Loading…</div>
+    <div class="vr-pager" id="verseRefPager" style="display:none">
+      <button id="vrPrev" onclick="verseRefPage(-1)">← Previous</button>
+      <span id="vrPage"></span>
+      <button id="vrNext" onclick="verseRefPage(1)">Next →</button>
+    </div>
   </div>
 </div>
 
