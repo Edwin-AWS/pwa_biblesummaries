@@ -144,7 +144,7 @@ self.addEventListener('fetch', event => {
   if (new URL(event.request.url).pathname.includes('/bible/')) {
     event.respondWith(
       caches.open(BIBLE_CACHE).then(async cache => {
-        const saved = await cache.match(event.request);
+        const saved = await cache.match(event.request, { ignoreSearch: true });
         if (saved) return saved;
         const response = await fetch(event.request);
         if (response.ok) await cache.put(event.request, response.clone());
@@ -163,20 +163,26 @@ self.addEventListener('fetch', event => {
   }
 
   // 'no-cache' asks the server whether the file changed, so new uploads show straight away
+  // Our own files are re-checked every time; other sites' files (Firebase, fonts) use the normal browser cache.
+  const sameOrigin = new URL(event.request.url).origin === self.location.origin;
   event.respondWith(
-    fetch(event.request, { cache: 'no-cache' })
+    fetch(event.request, sameOrigin ? { cache: 'no-cache' } : undefined)
       .then(response => {
-        // Only cache valid same-origin or CORS responses — never opaque/error responses
+        // Save good responses, plus Firebase/font files from other sites (they come back "opaque")
         if (
           response &&
-          response.ok &&
-          (response.type === 'basic' || response.type === 'cors')
+          ((response.ok && (response.type === 'basic' || response.type === 'cors')) ||
+            (response.type === 'opaque' && /(^|\.)(gstatic\.com|googleapis\.com)$/.test(new URL(event.request.url).hostname)))
         ) {
           const clone = response.clone();
           caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
         }
         return response;
       })
-      .catch(() => caches.match(event.request))
+      .catch(() =>
+        // Offline: use the saved copy (ignoring ?query bits), and open the app itself for any page link
+        caches.match(event.request, { ignoreSearch: true }).then(saved =>
+          saved || (event.request.mode === 'navigate' ? caches.match('./index.html') : undefined))
+      )
   );
 });
