@@ -886,6 +886,11 @@
     #summaryContent>:first-child,#summaryContent h1:first-child,#summaryContent h2:first-child{margin-top:0}
     #summaryContent h1,#summaryContent h2{margin-top:6px}
 
+    /* ── Summary title sticks flush under the header (no text peeking above it) ── */
+    .left{padding-top:0!important}
+    .left .panel-heading{padding-top:10px;margin-top:0}
+    #summaryContent h2:first-of-type{top:0;margin-top:0;padding-top:10px}
+
 </style>
   <!-- Firebase -->
   <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
